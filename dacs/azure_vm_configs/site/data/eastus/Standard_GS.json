@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "region": "eastus",
+  "series": "Standard_GS",
+  "updatedAt": "2026-12-08T02:53:51Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_GS1",
+      "region": "eastus",
+      "series": "Standard_GS",
+      "family": "standardGSFamily",
+      "vcpus": 2,
+      "availableVcpus": 2,
+      "memoryGiB": 28,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 56.0,
+      "networkMbps": null,
+      "networkStatus": "unknown",
+      "networkSources": [],
+      "maxNics": 2,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_GS2",
+      "region": "eastus",
+      "series": "Standard_GS",
+      "family": "standardGSFamily",
+      "vcpus": 4,
+      "availableVcpus": 4,
+      "memoryGiB": 56,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 112.0,
+      "networkMbps": null,
+      "networkStatus": "unknown",
+      "networkSources": [],
+      "maxNics": 2,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": null
+    }
+  ]
+}

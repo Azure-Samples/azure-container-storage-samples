@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore public Azure VM configurations for DACS cache server planning. Compare CPU, memory, local NVMe storage, and network specifications.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Azure VM explorer | DACS</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to VM sizes</a>
+  <header class="masthead">
+    <a class="brand" href="./" aria-label="DACS Azure VM explorer home"><span class="brand-mark" aria-hidden="true">D</span><strong>DACS</strong><span class="brand-divider"></span><span>Azure VM explorer</span></a>
+    <a href="#data-notes">Data &amp; sizing guide <span aria-hidden="true">&#8599;</span></a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div><p class="eyebrow">CACHE SERVER PLANNING</p><h1 id="page-title">The right VM. A stronger cache.</h1><p class="lead">Explore Azure VM configurations. Shortlist the CPU, memory, local NVMe storage, and network profile your DACS workload needs.</p></div>
+      <div class="hero-note"><span class="status-dot"></span> Public Azure specifications<span>No sign-in. No telemetry. No backend.</span></div>
+    </section>
+    <section class="metrics" aria-label="Dataset summary">
+      <div><span class="metric-label">MATCHING SIZES</span><strong id="matching-count">--</strong><span id="total-count">Loading inventory</span></div>
+      <div><span class="metric-label">REPORTED LOCAL NVMe</span><strong id="nvme-count">--</strong><span>Sizes with known NVMe capacity</span></div>
+      <div><span class="metric-label">ACTIVE REGION</span><strong id="active-region">--</strong><span>Snapshot, not allocation availability</span></div>
+      <div><span class="metric-label">DATA REFRESHED</span><strong id="updated-date">--</strong><span id="updated-time">UTC snapshot time</span></div>
+    </section>
+    <div id="status" class="notice" role="status" aria-live="polite">Loading VM configurations...</div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <div class="workspace">
+      <aside class="filters card" aria-labelledby="filters-title">
+        <div class="section-heading"><h2 id="filters-title">Refine your view</h2><button id="reset" class="text-button" type="button">Reset</button></div>
+        <form id="filters">
+          <label for="region">Region</label><select id="region" disabled><option>Loading regions...</option></select>
+          <label for="series">VM series</label><select id="series" disabled><option value="">All series</option></select>
+          <p class="field-help">Series groups share a name prefix, such as Standard_L.</p>
+          <label for="search">Find a VM size</label><input id="search" type="search" placeholder="For example, L32s_v3" autocomplete="off" maxlength="150">
+          <div class="filter-divider"></div>
+          <p class="eyebrow">MINIMUM REQUIREMENTS</p>
+          <div class="input-pair"><div><label for="min-cpu">vCPUs</label><input id="min-cpu" type="number" min="0" step="1" placeholder="Any"></div><div><label for="min-memory">Memory (GiB)</label><input id="min-memory" type="number" min="0" step="any" placeholder="Any"></div></div>
+          <label for="min-nvme">Local NVMe capacity (GiB)</label><input id="min-nvme" type="number" min="0" step="any" placeholder="Any">
+          <label for="min-network">Expected outbound bandwidth (Mbps)</label><input id="min-network" type="number" min="0" step="any" placeholder="Any">
+          <label class="check"><input id="nvme-only" type="checkbox">Reported local NVMe only</label>
+          <label class="check"><input id="accelerated-only" type="checkbox">Accelerated networking</label>
+          <p class="field-help">Minimum filters exclude unknown values. Bandwidth filters also exclude qualified or conflicting figures.</p>
+        </form>
+        <div class="filter-tip"><strong>Start with your working set.</strong><p>Use local NVMe capacity to shortlist storage, then balance memory and expected network bandwidth. Validate with your own workload.</p></div>
+      </aside>
+      <section id="results" class="results card" aria-labelledby="results-title" tabindex="-1">
+        <div class="table-toolbar">
+          <div><h2 id="results-title">Explore VM sizes</h2><p id="results-caption">Select up to four sizes to compare.</p></div>
+          <div class="toolbar-actions">
+            <button id="export" type="button" class="button" disabled>Export CSV</button>
+            <button id="share" type="button" class="button">Share view</button>
+            <details class="column-picker" id="column-picker"><summary class="button">Columns <span aria-hidden="true">&#9662;</span></summary><fieldset id="columns"><legend>Visible columns</legend></fieldset></details>
+          </div>
+        </div>
+        <div class="table-scroll"><table id="vm-table"><caption class="sr-only">Azure VM configurations. Activate a column heading to sort. Unknown values sort last in either direction.</caption><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+        <div class="table-footer"><span id="page-info">No rows loaded</span><div><label class="inline-label" for="page-size">Rows</label><select id="page-size"><option>25</option><option selected>50</option><option>100</option></select><button id="previous" class="button" type="button" disabled aria-label="Previous page">&#8592;</button><button id="next" class="button" type="button" disabled aria-label="Next page">&#8594;</button></div></div>
+        <p class="table-note">NVMe capacity is total local capacity in GiB (1 GiB = 1,024 MiB). Network figures are expected outbound bandwidth aggregated across all NICs, not guaranteed application throughput. Qualified values and conflicts sort after exact numbers.</p>
+      </section>
+    </div>
+    <section class="card comparison" id="comparison" aria-labelledby="comparison-title" hidden>
+      <div class="section-heading"><div><p class="eyebrow">YOUR SHORTLIST</p><h2 id="comparison-title">Compare configurations</h2></div><button id="clear-comparison" class="button" type="button">Clear shortlist</button></div>
+      <p>Selections remain while you refine filters in this region. Change regions to start a new shortlist.</p>
+      <div class="table-scroll"><table id="comparison-table"></table></div>
+    </section>
+    <section class="guide" id="data-notes" aria-labelledby="guide-title">
+      <div><p class="eyebrow">READ THE NUMBERS IN CONTEXT</p><h2 id="guide-title">A shortlist, not a sizing guarantee.</h2><p>These hardware specifications can help you identify candidates. They do not certify DACS support or replace capacity planning, regional availability checks, or workload benchmarks. Validate specifications in <a href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview">Azure VM Sizes docs</a>.</p></div>
+      <div class="guide-items">
+        <details open><summary>Where does the data come from?</summary><p>The refresh job queries the <a href="https://learn.microsoft.com/rest/api/compute/resource-skus/list">Azure Resource SKUs API</a> and corroborates names against the <a href="https://learn.microsoft.com/rest/api/cost-management/retail-prices/azure-retail-prices">public Azure Retail Prices catalog</a>. All corroborated VM sizes returned for the region are included, even when subscription restrictions apply. Unlisted products are not published. No prices or subscription restrictions are collected into the website.</p></details>
+        <details><summary>Why are some values unknown?</summary><p>The SKU API does not consistently report local NVMe attributes or network bandwidth. Unknown means not reported, not zero. NVMe disks are counted only when the API reports a consistent total and per-disk capacity. Managed-disk NVMe controllers are not treated as local NVMe storage.</p><p>The refresh job imports per-size Network tables from the <a href="https://github.com/MicrosoftDocs/azure-compute-docs">public Microsoft documentation source</a> at one pinned commit. Exact SKU-name matches supply bandwidth; qualifiers such as "+" remain visible, and conflicting sources do not supply a numeric value. Select a VM name to inspect all source rows, their commit, and retrieval time. Backend RDMA specifications are separate and do not replace outbound bandwidth.</p><p>Network specification facts are attributed to Microsoft documentation, available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Importing a source is not a human review or a performance measurement.</p></details>
+        <details><summary>What should I validate for DACS?</summary><p>Check usable cache capacity, working-set memory, sustained network throughput, CPU needs, software requirements, and failure recovery. Local disks are ephemeral: plan for data loss on deallocation or host failure. SKU presence is not a guarantee of quota, capacity, or deployment eligibility.</p></details>
+        <details><summary>How do I update or host this page?</summary><p>This sample runs entirely in your browser and uses only bundled files. Use an HTTP-based HTML preview or a local static server. Run the included Python refresh job when you need newer or additional regional snapshots. See <a href="https://github.com/azure-container-storage-samples/tree/main/dacs/azure_vm_configs">the sample documentation</a> for instructions.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>DACS / Azure VM explorer</span><span>Configuration reference &middot; No live capacity or pricing claims</span></footer>
+  <dialog id="vm-dialog" aria-labelledby="dialog-title"><div class="section-heading"><h2 id="dialog-title"></h2><button id="close-dialog" type="button" class="button">Close</button></div><div id="vm-details"></div></dialog>
+  <dialog id="share-dialog" aria-labelledby="share-title"><h2 id="share-title">Share this view</h2><p>Copy this URL to share the region, filters, columns, and sorting. The shortlist is not included.</p><label for="share-url">View URL</label><input id="share-url" type="text" readonly><button id="close-share" type="button" class="button">Done</button></dialog>
+  <noscript><p class="error">Enable JavaScript to filter and compare the bundled VM configuration data.</p></noscript>
+</body>
+</html>

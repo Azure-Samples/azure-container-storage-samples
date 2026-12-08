@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "region": "eastus",
+  "series": "Standard_PB",
+  "updatedAt": "2026-12-08T02:53:51Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_PB6s",
+      "region": "eastus",
+      "series": "Standard_PB",
+      "family": "standardPBSFamily",
+      "vcpus": 6,
+      "availableVcpus": 6,
+      "memoryGiB": 112,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 736.0,
+      "networkMbps": null,
+      "networkStatus": "unknown",
+      "networkSources": [],
+      "maxNics": 1,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 12,
+      "premiumStorage": true,
+      "gpus": null
+    }
+  ]
+}
