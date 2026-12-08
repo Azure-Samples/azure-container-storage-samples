@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "regions": [
+    {
+      "name": "eastus",
+      "displayName": "East US",
+      "updatedAt": "2026-12-08T02:53:51Z",
+      "count": 1558,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "eastus/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "eastus/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "eastus/Standard_D.json",
+          "count": 440
+        },
+        {
+          "name": "Standard_DC",
+          "path": "eastus/Standard_DC.json",
+          "count": 62
+        },
+        {
+          "name": "Standard_DS",
+          "path": "eastus/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "eastus/Standard_E.json",
+          "count": 454
+        },
+        {
+          "name": "Standard_EC",
+          "path": "eastus/Standard_EC.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_F",
+          "path": "eastus/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "eastus/Standard_FX.json",
+          "count": 57
+        },
+        {
+          "name": "Standard_G",
+          "path": "eastus/Standard_G.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_GS",
+          "path": "eastus/Standard_GS.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_HB",
+          "path": "eastus/Standard_HB.json",
+          "count": 23
+        },
+        {
+          "name": "Standard_HC",
+          "path": "eastus/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_HX",
+          "path": "eastus/Standard_HX.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "eastus/Standard_L.json",
+          "count": 78
+        },
+        {
+          "name": "Standard_M",
+          "path": "eastus/Standard_M.json",
+          "count": 142
+        },
+        {
+          "name": "Standard_NC",
+          "path": "eastus/Standard_NC.json",
+          "count": 20
+        },
+        {
+          "name": "Standard_ND",
+          "path": "eastus/Standard_ND.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_NP",
+          "path": "eastus/Standard_NP.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "eastus/Standard_NV.json",
+          "count": 13
+        },
+        {
+          "name": "Standard_PB",
+          "path": "eastus/Standard_PB.json",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-08T02:53:51Z",
+  "skuSource": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "publicCatalogSource": "https://prices.azure.com/api/retail/prices"
+}
