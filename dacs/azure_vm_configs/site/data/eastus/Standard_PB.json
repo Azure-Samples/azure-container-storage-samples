@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "region": "eastus",
   "series": "Standard_PB",
-  "updatedAt": "2026-12-08T02:53:51Z",
+  "updatedAt": "2026-12-08T22:07:32Z",
   "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
   "sizes": [
     {

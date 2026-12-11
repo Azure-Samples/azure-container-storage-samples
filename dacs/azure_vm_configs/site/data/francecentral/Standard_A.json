@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "region": "francecentral",
+  "series": "Standard_A",
+  "updatedAt": "2026-12-08T22:14:06Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_A1_v2",
+      "region": "francecentral",
+      "series": "Standard_A",
+      "family": "standardAv2Family",
+      "vcpus": 1,
+      "availableVcpus": 1,
+      "memoryGiB": 2,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 10.0,
+      "networkMbps": 250.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 250.0,
+          "text": "250",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/av2-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/av2-series.md#L102",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 2,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 2,
+      "premiumStorage": false,
+      "gpus": null
+    },
+    {
+      "name": "Standard_A2_v2",
+      "region": "francecentral",
+      "series": "Standard_A",
+      "family": "standardAv2Family",
+      "vcpus": 2,
+      "availableVcpus": 2,
+      "memoryGiB": 4,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 20.0,
+      "networkMbps": 500.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 500.0,
+          "text": "500",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/av2-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/av2-series.md#L103",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 2,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 4,
+      "premiumStorage": false,
+      "gpus": null
+    },
+    {
+      "name": "Standard_A2m_v2",
+      "region": "francecentral",
+      "series": "Standard_A",
+      "family": "standardAv2Family",
+      "vcpus": 2,
+      "availableVcpus": 2,
+      "memoryGiB": 16,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 20.0,
+      "networkMbps": 500.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 500.0,
+          "text": "500",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/av2-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/av2-series.md#L106",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 2,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 4,
+      "premiumStorage": false,
+      "gpus": null
+    },
+    {
+      "name": "Standard_A4_v2",
+      "region": "francecentral",
+      "series": "Standard_A",
+      "family": "standardAv2Family",
+      "vcpus": 4,
+      "availableVcpus": 4,
+      "memoryGiB": 8,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 40.0,
+      "networkMbps": 1000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 1000.0,
+          "text": "1,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/av2-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/av2-series.md#L104",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 4,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": false,
+      "gpus": null
+    },
+    {
+      "name": "Standard_A4m_v2",
+      "region": "francecentral",
+      "series": "Standard_A",
+      "family": "standardAv2Family",
+      "vcpus": 4,
+      "availableVcpus": 4,
+      "memoryGiB": 32,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 40.0,
+      "networkMbps": 1000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 1000.0,
+          "text": "1,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/av2-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/av2-series.md#L107",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 4,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": false,
+      "gpus": null
+    },
+    {
+      "name": "Standard_A8_v2",
+      "region": "francecentral",
+      "series": "Standard_A",
+      "family": "standardAv2Family",
+      "vcpus": 8,
+      "availableVcpus": 8,
+      "memoryGiB": 16,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 80.0,
+      "networkMbps": 2000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 2000.0,
+          "text": "2,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/av2-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/av2-series.md#L105",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": false,
+      "gpus": null
+    },
+    {
+      "name": "Standard_A8m_v2",
+      "region": "francecentral",
+      "series": "Standard_A",
+      "family": "standardAv2Family",
+      "vcpus": 8,
+      "availableVcpus": 8,
+      "memoryGiB": 64,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 80.0,
+      "networkMbps": 2000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 2000.0,
+          "text": "2,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/av2-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/av2-series.md#L108",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": false,
+      "gpus": null
+    }
+  ]
+}

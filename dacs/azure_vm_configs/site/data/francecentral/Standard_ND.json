@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "region": "francecentral",
+  "series": "Standard_ND",
+  "updatedAt": "2026-12-08T22:14:06Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_ND96is_MI300X_v5",
+      "region": "francecentral",
+      "series": "Standard_ND",
+      "family": "standardNDISv5MI300XFamily",
+      "vcpus": 96,
+      "availableVcpus": 96,
+      "memoryGiB": 1850,
+      "localNvmeGiB": 28610.229,
+      "localNvmeDisks": 8,
+      "tempStorageGiB": 1024.0,
+      "networkMbps": null,
+      "networkStatus": "unknown",
+      "networkSources": [],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_ND96isr_H200_v5",
+      "region": "francecentral",
+      "series": "Standard_ND",
+      "family": "standardNDISRH200V5Family",
+      "vcpus": 96,
+      "availableVcpus": 96,
+      "memoryGiB": 1850,
+      "localNvmeGiB": 28610.229,
+      "localNvmeDisks": 8,
+      "tempStorageGiB": 1024.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nd-h200-v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nd-h200-v5-series.md#L87",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 8
+    },
+    {
+      "name": "Standard_ND96isr_MI300X_v5",
+      "region": "francecentral",
+      "series": "Standard_ND",
+      "family": "standardNDISv5MI300XFamily",
+      "vcpus": 96,
+      "availableVcpus": 96,
+      "memoryGiB": 1850,
+      "localNvmeGiB": 28610.229,
+      "localNvmeDisks": 8,
+      "tempStorageGiB": 1024.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ndmi300xv5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ndmi300xv5-series.md#L83",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 8
+    }
+  ]
+}

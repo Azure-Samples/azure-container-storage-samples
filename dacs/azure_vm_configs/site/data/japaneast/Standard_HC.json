@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "region": "japaneast",
+  "series": "Standard_HC",
+  "updatedAt": "2026-12-08T22:14:55Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_HC44-16rs",
+      "region": "japaneast",
+      "series": "Standard_HC",
+      "family": "standardHCSFamily",
+      "vcpus": 44,
+      "availableVcpus": 16,
+      "memoryGiB": 352,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 700.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hc-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hc-series.md#L102",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 4,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HC44-32rs",
+      "region": "japaneast",
+      "series": "Standard_HC",
+      "family": "standardHCSFamily",
+      "vcpus": 44,
+      "availableVcpus": 32,
+      "memoryGiB": 352,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 700.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hc-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hc-series.md#L103",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 4,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HC44rs",
+      "region": "japaneast",
+      "series": "Standard_HC",
+      "family": "standardHCSFamily",
+      "vcpus": 44,
+      "availableVcpus": 44,
+      "memoryGiB": 352,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 700.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hc-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hc-series.md#L101",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 4,
+      "premiumStorage": true,
+      "gpus": null
+    }
+  ]
+}

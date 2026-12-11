@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "region": "swedensouth",
+  "series": "Standard_L",
+  "updatedAt": "2026-12-08T22:16:17Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_L16as_v3",
+      "region": "swedensouth",
+      "series": "Standard_L",
+      "family": "standardLASv3Family",
+      "vcpus": 16,
+      "availableVcpus": 16,
+      "memoryGiB": 128,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 160.0,
+      "networkMbps": 12500.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 12500.0,
+          "text": "12,500",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/storage-optimized/lasv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/storage-optimized/lasv3-series.md#L102",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_L32as_v3",
+      "region": "swedensouth",
+      "series": "Standard_L",
+      "family": "standardLASv3Family",
+      "vcpus": 32,
+      "availableVcpus": 32,
+      "memoryGiB": 256,
+      "localNvmeGiB": 7152.557,
+      "localNvmeDisks": 4,
+      "tempStorageGiB": 320.0,
+      "networkMbps": 16000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 16000.0,
+          "text": "16,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/storage-optimized/lasv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/storage-optimized/lasv3-series.md#L103",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_L48as_v3",
+      "region": "swedensouth",
+      "series": "Standard_L",
+      "family": "standardLASv3Family",
+      "vcpus": 48,
+      "availableVcpus": 48,
+      "memoryGiB": 384,
+      "localNvmeGiB": 10728.836,
+      "localNvmeDisks": 6,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 24000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 24000.0,
+          "text": "24,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/storage-optimized/lasv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/storage-optimized/lasv3-series.md#L104",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_L64as_v3",
+      "region": "swedensouth",
+      "series": "Standard_L",
+      "family": "standardLASv3Family",
+      "vcpus": 64,
+      "availableVcpus": 64,
+      "memoryGiB": 512,
+      "localNvmeGiB": 14305.114,
+      "localNvmeDisks": 8,
+      "tempStorageGiB": 640.0,
+      "networkMbps": 32000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 32000.0,
+          "text": "32,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/storage-optimized/lasv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/storage-optimized/lasv3-series.md#L105",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_L80as_v3",
+      "region": "swedensouth",
+      "series": "Standard_L",
+      "family": "standardLASv3Family",
+      "vcpus": 80,
+      "availableVcpus": 80,
+      "memoryGiB": 640,
+      "localNvmeGiB": 17881.393,
+      "localNvmeDisks": 10,
+      "tempStorageGiB": 800.0,
+      "networkMbps": 32000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 32000.0,
+          "text": "32,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/storage-optimized/lasv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/storage-optimized/lasv3-series.md#L106",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_L8as_v3",
+      "region": "swedensouth",
+      "series": "Standard_L",
+      "family": "standardLASv3Family",
+      "vcpus": 8,
+      "availableVcpus": 8,
+      "memoryGiB": 64,
+      "localNvmeGiB": 1788.139,
+      "localNvmeDisks": 1,
+      "tempStorageGiB": 80.0,
+      "networkMbps": 12500.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 12500.0,
+          "text": "12,500",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/storage-optimized/lasv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/storage-optimized/lasv3-series.md#L101",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 4,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": null
+    }
+  ]
+}

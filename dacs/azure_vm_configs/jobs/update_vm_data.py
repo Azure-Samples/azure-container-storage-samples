@@ -140,7 +140,8 @@ def build_region(skus, region, display_name, public_names, specs, updated):
     api_count = 0
     omitted = 0
     for sku in skus:
-        if sku.get("resourceType") != "virtualMachines" or region not in sku.get("locations", []):
+        if (sku.get("resourceType") != "virtualMachines" or
+                region not in (location.lower() for location in sku.get("locations", []))):
             continue
         api_count += 1
         if sku.get("name") not in public_names:

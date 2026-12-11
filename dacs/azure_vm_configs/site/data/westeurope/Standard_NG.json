@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "region": "westeurope",
+  "series": "Standard_NG",
+  "updatedAt": "2026-12-08T22:17:52Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_NG16ads_V620_v1",
+      "region": "westeurope",
+      "series": "Standard_NG",
+      "family": "StandardNGADSV620v1Family",
+      "vcpus": 16,
+      "availableVcpus": 16,
+      "memoryGiB": 32,
+      "localNvmeGiB": 1788.139,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 512.0,
+      "networkMbps": 20000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 20000.0,
+          "text": "20,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ngadsv620-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ngadsv620-series.md#L93",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 4,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_NG32ads_V620_v1",
+      "region": "westeurope",
+      "series": "Standard_NG",
+      "family": "StandardNGADSV620v1Family",
+      "vcpus": 32,
+      "availableVcpus": 32,
+      "memoryGiB": 64,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 4,
+      "tempStorageGiB": 1024.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ngadsv620-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ngadsv620-series.md#L94",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_NG8ads_V620_v1",
+      "region": "westeurope",
+      "series": "Standard_NG",
+      "family": "StandardNGADSV620v1Family",
+      "vcpus": 8,
+      "availableVcpus": 8,
+      "memoryGiB": 16,
+      "localNvmeGiB": 894.069,
+      "localNvmeDisks": 1,
+      "tempStorageGiB": 256.0,
+      "networkMbps": 10000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 10000.0,
+          "text": "10,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ngadsv620-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ngadsv620-series.md#L92",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 2,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": null
+    }
+  ]
+}

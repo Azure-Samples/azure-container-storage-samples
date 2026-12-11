@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "region": "eastus",
   "series": "Standard_DC",
-  "updatedAt": "2026-12-08T02:53:51Z",
+  "updatedAt": "2026-12-08T22:07:32Z",
   "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
   "sizes": [
     {
@@ -48,7 +48,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv5-series.md#L107",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -80,7 +80,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv6-series.md#L79",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -134,7 +134,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv5-series.md#L92",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -166,7 +166,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv6-series.md#L72",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -330,7 +330,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv5-series.md#L104",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -362,7 +362,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv6-series.md#L76",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -394,7 +394,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv5-series.md#L89",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -426,7 +426,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv6-series.md#L69",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -524,7 +524,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv5-series.md#L108",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -556,7 +556,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv6-series.md#L80",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -610,7 +610,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv5-series.md#L93",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -642,7 +642,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv6-series.md#L73",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -740,7 +740,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv5-series.md#L109",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -772,7 +772,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv6-series.md#L81",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -826,7 +826,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv5-series.md#L94",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -858,7 +858,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv6-series.md#L74",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -956,7 +956,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv5-series.md#L105",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -988,7 +988,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv6-series.md#L77",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1042,7 +1042,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv5-series.md#L90",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1074,7 +1074,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv6-series.md#L70",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1172,7 +1172,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv5-series.md#L110",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1204,7 +1204,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv6-series.md#L82",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1258,7 +1258,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv5-series.md#L95",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1290,7 +1290,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv6-series.md#L75",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1344,7 +1344,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv5-series.md#L106",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1376,7 +1376,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv6-series.md#L78",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1430,7 +1430,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv5-series.md#L91",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1462,7 +1462,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv6-series.md#L71",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1560,7 +1560,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv5-series.md#L111",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1592,7 +1592,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcadsv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcadsv6-series.md#L83",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1646,7 +1646,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv5-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv5-series.md#L96",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1678,7 +1678,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/dcasv6-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/dcasv6-series.md#L76",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,

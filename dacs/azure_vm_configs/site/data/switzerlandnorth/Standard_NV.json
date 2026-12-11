@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "region": "switzerlandnorth",
+  "series": "Standard_NV",
+  "updatedAt": "2026-12-08T22:16:37Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_NV12ads_A10_v5",
+      "region": "switzerlandnorth",
+      "series": "Standard_NV",
+      "family": "StandardNVADSA10v5Family",
+      "vcpus": 12,
+      "availableVcpus": 12,
+      "memoryGiB": 110,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 360.0,
+      "networkMbps": 10000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 10000.0,
+          "text": "10,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series.md#L99",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 4,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NV18ads_A10_v5",
+      "region": "switzerlandnorth",
+      "series": "Standard_NV",
+      "family": "StandardNVADSA10v5Family",
+      "vcpus": 18,
+      "availableVcpus": 18,
+      "memoryGiB": 220,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 720.0,
+      "networkMbps": 20000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 20000.0,
+          "text": "20,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series.md#L100",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 6,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NV36adms_A10_v5",
+      "region": "switzerlandnorth",
+      "series": "Standard_NV",
+      "family": "StandardNVADSA10v5Family",
+      "vcpus": 36,
+      "availableVcpus": 36,
+      "memoryGiB": 880,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 2880.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series.md#L102",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NV36ads_A10_v5",
+      "region": "switzerlandnorth",
+      "series": "Standard_NV",
+      "family": "StandardNVADSA10v5Family",
+      "vcpus": 36,
+      "availableVcpus": 36,
+      "memoryGiB": 440,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 1440.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series.md#L101",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NV6ads_A10_v5",
+      "region": "switzerlandnorth",
+      "series": "Standard_NV",
+      "family": "StandardNVADSA10v5Family",
+      "vcpus": 6,
+      "availableVcpus": 6,
+      "memoryGiB": 55,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 180.0,
+      "networkMbps": 5000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 5000.0,
+          "text": "5,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series.md#L98",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 2,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 4,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NV72ads_A10_v5",
+      "region": "switzerlandnorth",
+      "series": "Standard_NV",
+      "family": "StandardNVADSA10v5Family",
+      "vcpus": 72,
+      "availableVcpus": 72,
+      "memoryGiB": 880,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 2880.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nvadsa10v5-series.md#L103",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": 2
+    }
+  ]
+}

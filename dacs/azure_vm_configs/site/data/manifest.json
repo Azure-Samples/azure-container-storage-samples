@@ -2,9 +2,1049 @@
   "schemaVersion": 1,
   "regions": [
     {
+      "name": "australiacentral",
+      "displayName": "Australia Central",
+      "updatedAt": "2026-12-08T22:14:03Z",
+      "count": 801,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "australiacentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "australiacentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "australiacentral/Standard_D.json",
+          "count": 207
+        },
+        {
+          "name": "Standard_DC",
+          "path": "australiacentral/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "australiacentral/Standard_DS.json",
+          "count": 23
+        },
+        {
+          "name": "Standard_E",
+          "path": "australiacentral/Standard_E.json",
+          "count": 334
+        },
+        {
+          "name": "Standard_EC",
+          "path": "australiacentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "australiacentral/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "australiacentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "australiacentral/Standard_L.json",
+          "count": 24
+        },
+        {
+          "name": "Standard_M",
+          "path": "australiacentral/Standard_M.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_NC",
+          "path": "australiacentral/Standard_NC.json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "australiacentral2",
+      "displayName": "Australia Central 2",
+      "updatedAt": "2026-12-08T22:14:04Z",
+      "count": 746,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "australiacentral2/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "australiacentral2/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "australiacentral2/Standard_D.json",
+          "count": 241
+        },
+        {
+          "name": "Standard_DC",
+          "path": "australiacentral2/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "australiacentral2/Standard_DS.json",
+          "count": 20
+        },
+        {
+          "name": "Standard_E",
+          "path": "australiacentral2/Standard_E.json",
+          "count": 322
+        },
+        {
+          "name": "Standard_EC",
+          "path": "australiacentral2/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "australiacentral2/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_L",
+          "path": "australiacentral2/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "australiacentral2/Standard_M.json",
+          "count": 43
+        },
+        {
+          "name": "Standard_NC",
+          "path": "australiacentral2/Standard_NC.json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "australiaeast",
+      "displayName": "Australia East",
+      "updatedAt": "2026-12-08T22:03:40Z",
+      "count": 1305,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "australiaeast/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "australiaeast/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "australiaeast/Standard_D.json",
+          "count": 394
+        },
+        {
+          "name": "Standard_DC",
+          "path": "australiaeast/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "australiaeast/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "australiaeast/Standard_E.json",
+          "count": 426
+        },
+        {
+          "name": "Standard_EC",
+          "path": "australiaeast/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "australiaeast/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "australiaeast/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "australiaeast/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "australiaeast/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HB",
+          "path": "australiaeast/Standard_HB.json",
+          "count": 10
+        },
+        {
+          "name": "Standard_HC",
+          "path": "australiaeast/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_HX",
+          "path": "australiaeast/Standard_HX.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "australiaeast/Standard_L.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_M",
+          "path": "australiaeast/Standard_M.json",
+          "count": 89
+        },
+        {
+          "name": "Standard_NC",
+          "path": "australiaeast/Standard_NC.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_ND",
+          "path": "australiaeast/Standard_ND.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "australiaeast/Standard_NV.json",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "australiasoutheast",
+      "displayName": "Australia Southeast",
+      "updatedAt": "2026-12-08T22:03:22Z",
+      "count": 1052,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "australiasoutheast/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "australiasoutheast/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "australiasoutheast/Standard_D.json",
+          "count": 316
+        },
+        {
+          "name": "Standard_DC",
+          "path": "australiasoutheast/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "australiasoutheast/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "australiasoutheast/Standard_E.json",
+          "count": 396
+        },
+        {
+          "name": "Standard_EC",
+          "path": "australiasoutheast/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "australiasoutheast/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "australiasoutheast/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "australiasoutheast/Standard_L.json",
+          "count": 21
+        },
+        {
+          "name": "Standard_M",
+          "path": "australiasoutheast/Standard_M.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_ND",
+          "path": "australiasoutheast/Standard_ND.json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "austriaeast",
+      "displayName": "Austria East",
+      "updatedAt": "2026-12-08T22:14:03Z",
+      "count": 671,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "austriaeast/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "austriaeast/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "austriaeast/Standard_D.json",
+          "count": 214
+        },
+        {
+          "name": "Standard_E",
+          "path": "austriaeast/Standard_E.json",
+          "count": 275
+        },
+        {
+          "name": "Standard_F",
+          "path": "austriaeast/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_L",
+          "path": "austriaeast/Standard_L.json",
+          "count": 28
+        },
+        {
+          "name": "Standard_M",
+          "path": "austriaeast/Standard_M.json",
+          "count": 76
+        }
+      ]
+    },
+    {
+      "name": "belgiumcentral",
+      "displayName": "Belgium Central",
+      "updatedAt": "2026-12-08T22:14:04Z",
+      "count": 704,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "belgiumcentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "belgiumcentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "belgiumcentral/Standard_D.json",
+          "count": 214
+        },
+        {
+          "name": "Standard_DC",
+          "path": "belgiumcentral/Standard_DC.json",
+          "count": 8
+        },
+        {
+          "name": "Standard_E",
+          "path": "belgiumcentral/Standard_E.json",
+          "count": 307
+        },
+        {
+          "name": "Standard_EC",
+          "path": "belgiumcentral/Standard_EC.json",
+          "count": 8
+        },
+        {
+          "name": "Standard_F",
+          "path": "belgiumcentral/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "belgiumcentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "belgiumcentral/Standard_L.json",
+          "count": 37
+        }
+      ]
+    },
+    {
+      "name": "brazilsouth",
+      "displayName": "Brazil South",
+      "updatedAt": "2026-12-08T22:03:58Z",
+      "count": 1237,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "brazilsouth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "brazilsouth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "brazilsouth/Standard_D.json",
+          "count": 372
+        },
+        {
+          "name": "Standard_DC",
+          "path": "brazilsouth/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "brazilsouth/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "brazilsouth/Standard_E.json",
+          "count": 422
+        },
+        {
+          "name": "Standard_EC",
+          "path": "brazilsouth/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "brazilsouth/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "brazilsouth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_HB",
+          "path": "brazilsouth/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_HC",
+          "path": "brazilsouth/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_L",
+          "path": "brazilsouth/Standard_L.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_M",
+          "path": "brazilsouth/Standard_M.json",
+          "count": 103
+        },
+        {
+          "name": "Standard_NC",
+          "path": "brazilsouth/Standard_NC.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_NV",
+          "path": "brazilsouth/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "brazilsoutheast",
+      "displayName": "Brazil Southeast",
+      "updatedAt": "2026-12-08T22:14:04Z",
+      "count": 738,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "brazilsoutheast/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "brazilsoutheast/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "brazilsoutheast/Standard_D.json",
+          "count": 238
+        },
+        {
+          "name": "Standard_DC",
+          "path": "brazilsoutheast/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "brazilsoutheast/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "brazilsoutheast/Standard_E.json",
+          "count": 320
+        },
+        {
+          "name": "Standard_EC",
+          "path": "brazilsoutheast/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "brazilsoutheast/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_L",
+          "path": "brazilsoutheast/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "brazilsoutheast/Standard_M.json",
+          "count": 47
+        }
+      ]
+    },
+    {
+      "name": "canadacentral",
+      "displayName": "Canada Central",
+      "updatedAt": "2026-12-08T22:14:04Z",
+      "count": 1295,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "canadacentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "canadacentral/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "canadacentral/Standard_D.json",
+          "count": 400
+        },
+        {
+          "name": "Standard_DC",
+          "path": "canadacentral/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "canadacentral/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "canadacentral/Standard_E.json",
+          "count": 420
+        },
+        {
+          "name": "Standard_EC",
+          "path": "canadacentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "canadacentral/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "canadacentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "canadacentral/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "canadacentral/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HB",
+          "path": "canadacentral/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_HC",
+          "path": "canadacentral/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_L",
+          "path": "canadacentral/Standard_L.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_M",
+          "path": "canadacentral/Standard_M.json",
+          "count": 89
+        },
+        {
+          "name": "Standard_NC",
+          "path": "canadacentral/Standard_NC.json",
+          "count": 13
+        },
+        {
+          "name": "Standard_ND",
+          "path": "canadacentral/Standard_ND.json",
+          "count": 1
+        },
+        {
+          "name": "Standard_NP",
+          "path": "canadacentral/Standard_NP.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "canadacentral/Standard_NV.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "canadaeast",
+      "displayName": "Canada East",
+      "updatedAt": "2026-12-08T22:14:05Z",
+      "count": 909,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "canadaeast/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "canadaeast/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "canadaeast/Standard_D.json",
+          "count": 286
+        },
+        {
+          "name": "Standard_DC",
+          "path": "canadaeast/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "canadaeast/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "canadaeast/Standard_E.json",
+          "count": 350
+        },
+        {
+          "name": "Standard_EC",
+          "path": "canadaeast/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "canadaeast/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "canadaeast/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "canadaeast/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "canadaeast/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_L",
+          "path": "canadaeast/Standard_L.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_M",
+          "path": "canadaeast/Standard_M.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_ND",
+          "path": "canadaeast/Standard_ND.json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "centralindia",
+      "displayName": "Central India",
+      "updatedAt": "2026-12-08T22:14:05Z",
+      "count": 1245,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "centralindia/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "centralindia/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "centralindia/Standard_D.json",
+          "count": 354
+        },
+        {
+          "name": "Standard_DC",
+          "path": "centralindia/Standard_DC.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_DS",
+          "path": "centralindia/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "centralindia/Standard_E.json",
+          "count": 406
+        },
+        {
+          "name": "Standard_EC",
+          "path": "centralindia/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "centralindia/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "centralindia/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_HB",
+          "path": "centralindia/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_HC",
+          "path": "centralindia/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_L",
+          "path": "centralindia/Standard_L.json",
+          "count": 43
+        },
+        {
+          "name": "Standard_M",
+          "path": "centralindia/Standard_M.json",
+          "count": 87
+        },
+        {
+          "name": "Standard_NC",
+          "path": "centralindia/Standard_NC.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_NV",
+          "path": "centralindia/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "centralus",
+      "displayName": "Central US",
+      "updatedAt": "2026-12-08T22:06:24Z",
+      "count": 1376,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "centralus/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "centralus/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "centralus/Standard_D.json",
+          "count": 440
+        },
+        {
+          "name": "Standard_DC",
+          "path": "centralus/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "centralus/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "centralus/Standard_E.json",
+          "count": 454
+        },
+        {
+          "name": "Standard_EC",
+          "path": "centralus/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "centralus/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "centralus/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_HB",
+          "path": "centralus/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "centralus/Standard_L.json",
+          "count": 54
+        },
+        {
+          "name": "Standard_M",
+          "path": "centralus/Standard_M.json",
+          "count": 106
+        },
+        {
+          "name": "Standard_NC",
+          "path": "centralus/Standard_NC.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_NCC",
+          "path": "centralus/Standard_NCC.json",
+          "count": 1
+        },
+        {
+          "name": "Standard_ND",
+          "path": "centralus/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NG",
+          "path": "centralus/Standard_NG.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "centralus/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "chilecentral",
+      "displayName": "Chile Central",
+      "updatedAt": "2026-12-08T22:14:05Z",
+      "count": 579,
+      "series": [
+        {
+          "name": "Standard_B",
+          "path": "chilecentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "chilecentral/Standard_D.json",
+          "count": 140
+        },
+        {
+          "name": "Standard_E",
+          "path": "chilecentral/Standard_E.json",
+          "count": 269
+        },
+        {
+          "name": "Standard_F",
+          "path": "chilecentral/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "chilecentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "chilecentral/Standard_L.json",
+          "count": 31
+        },
+        {
+          "name": "Standard_M",
+          "path": "chilecentral/Standard_M.json",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "name": "denmarkeast",
+      "displayName": "Denmark East",
+      "updatedAt": "2026-12-08T22:14:05Z",
+      "count": 451,
+      "series": [
+        {
+          "name": "Standard_D",
+          "path": "denmarkeast/Standard_D.json",
+          "count": 154
+        },
+        {
+          "name": "Standard_E",
+          "path": "denmarkeast/Standard_E.json",
+          "count": 280
+        },
+        {
+          "name": "Standard_L",
+          "path": "denmarkeast/Standard_L.json",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "name": "eastasia",
+      "displayName": "East Asia",
+      "updatedAt": "2026-12-08T22:06:47Z",
+      "count": 1240,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "eastasia/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "eastasia/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "eastasia/Standard_D.json",
+          "count": 354
+        },
+        {
+          "name": "Standard_DC",
+          "path": "eastasia/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "eastasia/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "eastasia/Standard_E.json",
+          "count": 408
+        },
+        {
+          "name": "Standard_EC",
+          "path": "eastasia/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "eastasia/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "eastasia/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "eastasia/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "eastasia/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_L",
+          "path": "eastasia/Standard_L.json",
+          "count": 37
+        },
+        {
+          "name": "Standard_M",
+          "path": "eastasia/Standard_M.json",
+          "count": 105
+        },
+        {
+          "name": "Standard_NV",
+          "path": "eastasia/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
       "name": "eastus",
       "displayName": "East US",
-      "updatedAt": "2026-12-08T02:53:51Z",
+      "updatedAt": "2026-12-08T22:07:32Z",
       "count": 1558,
       "series": [
         {
@@ -113,9 +1153,3408 @@
           "count": 1
         }
       ]
+    },
+    {
+      "name": "eastus2",
+      "displayName": "East US 2",
+      "updatedAt": "2026-12-08T22:07:27Z",
+      "count": 1457,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "eastus2/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "eastus2/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "eastus2/Standard_D.json",
+          "count": 440
+        },
+        {
+          "name": "Standard_DC",
+          "path": "eastus2/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "eastus2/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "eastus2/Standard_E.json",
+          "count": 454
+        },
+        {
+          "name": "Standard_EC",
+          "path": "eastus2/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "eastus2/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "eastus2/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "eastus2/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "eastus2/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HB",
+          "path": "eastus2/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_HC",
+          "path": "eastus2/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_HX",
+          "path": "eastus2/Standard_HX.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "eastus2/Standard_L.json",
+          "count": 68
+        },
+        {
+          "name": "Standard_M",
+          "path": "eastus2/Standard_M.json",
+          "count": 142
+        },
+        {
+          "name": "Standard_NC",
+          "path": "eastus2/Standard_NC.json",
+          "count": 13
+        },
+        {
+          "name": "Standard_NCC",
+          "path": "eastus2/Standard_NCC.json",
+          "count": 1
+        },
+        {
+          "name": "Standard_ND",
+          "path": "eastus2/Standard_ND.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NG",
+          "path": "eastus2/Standard_NG.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "eastus2/Standard_NV.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "francecentral",
+      "displayName": "France Central",
+      "updatedAt": "2026-12-08T22:14:06Z",
+      "count": 1137,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "francecentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "francecentral/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "francecentral/Standard_D.json",
+          "count": 354
+        },
+        {
+          "name": "Standard_DC",
+          "path": "francecentral/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "francecentral/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "francecentral/Standard_E.json",
+          "count": 406
+        },
+        {
+          "name": "Standard_EC",
+          "path": "francecentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "francecentral/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "francecentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "francecentral/Standard_L.json",
+          "count": 43
+        },
+        {
+          "name": "Standard_M",
+          "path": "francecentral/Standard_M.json",
+          "count": 38
+        },
+        {
+          "name": "Standard_NC",
+          "path": "francecentral/Standard_NC.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_ND",
+          "path": "francecentral/Standard_ND.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "francecentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "francesouth",
+      "displayName": "France South",
+      "updatedAt": "2026-12-08T22:14:07Z",
+      "count": 610,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "francesouth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "francesouth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "francesouth/Standard_D.json",
+          "count": 201
+        },
+        {
+          "name": "Standard_DC",
+          "path": "francesouth/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "francesouth/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "francesouth/Standard_E.json",
+          "count": 276
+        },
+        {
+          "name": "Standard_EC",
+          "path": "francesouth/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "francesouth/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_L",
+          "path": "francesouth/Standard_L.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "germanynorth",
+      "displayName": "Germany North",
+      "updatedAt": "2026-12-08T22:14:07Z",
+      "count": 807,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "germanynorth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "germanynorth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "germanynorth/Standard_D.json",
+          "count": 238
+        },
+        {
+          "name": "Standard_DC",
+          "path": "germanynorth/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "germanynorth/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "germanynorth/Standard_E.json",
+          "count": 334
+        },
+        {
+          "name": "Standard_EC",
+          "path": "germanynorth/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "germanynorth/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "germanynorth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "germanynorth/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "germanynorth/Standard_M.json",
+          "count": 34
+        }
+      ]
+    },
+    {
+      "name": "germanywestcentral",
+      "displayName": "Germany West Central",
+      "updatedAt": "2026-12-08T22:14:07Z",
+      "count": 1323,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "germanywestcentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "germanywestcentral/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "germanywestcentral/Standard_D.json",
+          "count": 384
+        },
+        {
+          "name": "Standard_DC",
+          "path": "germanywestcentral/Standard_DC.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_DS",
+          "path": "germanywestcentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "germanywestcentral/Standard_E.json",
+          "count": 434
+        },
+        {
+          "name": "Standard_EC",
+          "path": "germanywestcentral/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "germanywestcentral/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "germanywestcentral/Standard_FX.json",
+          "count": 57
+        },
+        {
+          "name": "Standard_L",
+          "path": "germanywestcentral/Standard_L.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_M",
+          "path": "germanywestcentral/Standard_M.json",
+          "count": 121
+        },
+        {
+          "name": "Standard_NC",
+          "path": "germanywestcentral/Standard_NC.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_NV",
+          "path": "germanywestcentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "indiasouthcentral",
+      "displayName": "India South Central",
+      "updatedAt": "2026-12-08T22:14:07Z",
+      "count": 539,
+      "series": [
+        {
+          "name": "Standard_D",
+          "path": "indiasouthcentral/Standard_D.json",
+          "count": 187
+        },
+        {
+          "name": "Standard_E",
+          "path": "indiasouthcentral/Standard_E.json",
+          "count": 286
+        },
+        {
+          "name": "Standard_F",
+          "path": "indiasouthcentral/Standard_F.json",
+          "count": 21
+        },
+        {
+          "name": "Standard_L",
+          "path": "indiasouthcentral/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "indiasouthcentral/Standard_M.json",
+          "count": 39
+        }
+      ]
+    },
+    {
+      "name": "indonesiacentral",
+      "displayName": "Indonesia Central",
+      "updatedAt": "2026-12-08T22:14:08Z",
+      "count": 913,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "indonesiacentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "indonesiacentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "indonesiacentral/Standard_D.json",
+          "count": 292
+        },
+        {
+          "name": "Standard_DC",
+          "path": "indonesiacentral/Standard_DC.json",
+          "count": 1
+        },
+        {
+          "name": "Standard_DS",
+          "path": "indonesiacentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "indonesiacentral/Standard_E.json",
+          "count": 358
+        },
+        {
+          "name": "Standard_F",
+          "path": "indonesiacentral/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "indonesiacentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "indonesiacentral/Standard_L.json",
+          "count": 31
+        },
+        {
+          "name": "Standard_M",
+          "path": "indonesiacentral/Standard_M.json",
+          "count": 76
+        },
+        {
+          "name": "Standard_NC",
+          "path": "indonesiacentral/Standard_NC.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NV",
+          "path": "indonesiacentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "israelcentral",
+      "displayName": "Israel Central",
+      "updatedAt": "2026-12-08T22:14:09Z",
+      "count": 723,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "israelcentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "israelcentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "israelcentral/Standard_D.json",
+          "count": 238
+        },
+        {
+          "name": "Standard_DC",
+          "path": "israelcentral/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "israelcentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "israelcentral/Standard_E.json",
+          "count": 320
+        },
+        {
+          "name": "Standard_EC",
+          "path": "israelcentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "israelcentral/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_M",
+          "path": "israelcentral/Standard_M.json",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "name": "italynorth",
+      "displayName": "Italy North",
+      "updatedAt": "2026-12-08T22:14:41Z",
+      "count": 1190,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "italynorth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "italynorth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "italynorth/Standard_D.json",
+          "count": 350
+        },
+        {
+          "name": "Standard_DC",
+          "path": "italynorth/Standard_DC.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_DS",
+          "path": "italynorth/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "italynorth/Standard_E.json",
+          "count": 416
+        },
+        {
+          "name": "Standard_EC",
+          "path": "italynorth/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "italynorth/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "italynorth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "italynorth/Standard_L.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_M",
+          "path": "italynorth/Standard_M.json",
+          "count": 54
+        },
+        {
+          "name": "Standard_NC",
+          "path": "italynorth/Standard_NC.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_ND",
+          "path": "italynorth/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NV",
+          "path": "italynorth/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "japaneast",
+      "displayName": "Japan East",
+      "updatedAt": "2026-12-08T22:14:55Z",
+      "count": 1299,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "japaneast/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "japaneast/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "japaneast/Standard_D.json",
+          "count": 354
+        },
+        {
+          "name": "Standard_DC",
+          "path": "japaneast/Standard_DC.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_DS",
+          "path": "japaneast/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "japaneast/Standard_E.json",
+          "count": 406
+        },
+        {
+          "name": "Standard_EC",
+          "path": "japaneast/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "japaneast/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "japaneast/Standard_FX.json",
+          "count": 57
+        },
+        {
+          "name": "Standard_G",
+          "path": "japaneast/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "japaneast/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HB",
+          "path": "japaneast/Standard_HB.json",
+          "count": 10
+        },
+        {
+          "name": "Standard_HC",
+          "path": "japaneast/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_L",
+          "path": "japaneast/Standard_L.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_M",
+          "path": "japaneast/Standard_M.json",
+          "count": 105
+        },
+        {
+          "name": "Standard_NC",
+          "path": "japaneast/Standard_NC.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_ND",
+          "path": "japaneast/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NG",
+          "path": "japaneast/Standard_NG.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NP",
+          "path": "japaneast/Standard_NP.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "japaneast/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "japanwest",
+      "displayName": "Japan West",
+      "updatedAt": "2026-12-08T22:14:29Z",
+      "count": 1112,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "japanwest/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "japanwest/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "japanwest/Standard_D.json",
+          "count": 326
+        },
+        {
+          "name": "Standard_DC",
+          "path": "japanwest/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "japanwest/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "japanwest/Standard_E.json",
+          "count": 394
+        },
+        {
+          "name": "Standard_EC",
+          "path": "japanwest/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "japanwest/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "japanwest/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "japanwest/Standard_L.json",
+          "count": 12
+        },
+        {
+          "name": "Standard_M",
+          "path": "japanwest/Standard_M.json",
+          "count": 89
+        },
+        {
+          "name": "Standard_NC",
+          "path": "japanwest/Standard_NC.json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "jioindiacentral",
+      "displayName": "Jio India Central",
+      "updatedAt": "2026-12-08T22:14:17Z",
+      "count": 615,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "jioindiacentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "jioindiacentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "jioindiacentral/Standard_D.json",
+          "count": 132
+        },
+        {
+          "name": "Standard_DC",
+          "path": "jioindiacentral/Standard_DC.json",
+          "count": 46
+        },
+        {
+          "name": "Standard_DS",
+          "path": "jioindiacentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "jioindiacentral/Standard_E.json",
+          "count": 222
+        },
+        {
+          "name": "Standard_EC",
+          "path": "jioindiacentral/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "jioindiacentral/Standard_F.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_L",
+          "path": "jioindiacentral/Standard_L.json",
+          "count": 12
+        },
+        {
+          "name": "Standard_M",
+          "path": "jioindiacentral/Standard_M.json",
+          "count": 82
+        },
+        {
+          "name": "Standard_NC",
+          "path": "jioindiacentral/Standard_NC.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_NV",
+          "path": "jioindiacentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "jioindiawest",
+      "displayName": "Jio India West",
+      "updatedAt": "2026-12-08T22:14:15Z",
+      "count": 614,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "jioindiawest/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "jioindiawest/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "jioindiawest/Standard_D.json",
+          "count": 132
+        },
+        {
+          "name": "Standard_DC",
+          "path": "jioindiawest/Standard_DC.json",
+          "count": 30
+        },
+        {
+          "name": "Standard_DS",
+          "path": "jioindiawest/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "jioindiawest/Standard_E.json",
+          "count": 222
+        },
+        {
+          "name": "Standard_EC",
+          "path": "jioindiawest/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "jioindiawest/Standard_F.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_L",
+          "path": "jioindiawest/Standard_L.json",
+          "count": 12
+        },
+        {
+          "name": "Standard_M",
+          "path": "jioindiawest/Standard_M.json",
+          "count": 96
+        },
+        {
+          "name": "Standard_NC",
+          "path": "jioindiawest/Standard_NC.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_NV",
+          "path": "jioindiawest/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "koreacentral",
+      "displayName": "Korea Central",
+      "updatedAt": "2026-12-08T22:14:49Z",
+      "count": 1258,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "koreacentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "koreacentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "koreacentral/Standard_D.json",
+          "count": 404
+        },
+        {
+          "name": "Standard_DC",
+          "path": "koreacentral/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "koreacentral/Standard_DS.json",
+          "count": 25
+        },
+        {
+          "name": "Standard_E",
+          "path": "koreacentral/Standard_E.json",
+          "count": 428
+        },
+        {
+          "name": "Standard_EC",
+          "path": "koreacentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "koreacentral/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "koreacentral/Standard_FX.json",
+          "count": 57
+        },
+        {
+          "name": "Standard_HB",
+          "path": "koreacentral/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_HC",
+          "path": "koreacentral/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_HX",
+          "path": "koreacentral/Standard_HX.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "koreacentral/Standard_L.json",
+          "count": 31
+        },
+        {
+          "name": "Standard_M",
+          "path": "koreacentral/Standard_M.json",
+          "count": 89
+        },
+        {
+          "name": "Standard_NC",
+          "path": "koreacentral/Standard_NC.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_ND",
+          "path": "koreacentral/Standard_ND.json",
+          "count": 1
+        },
+        {
+          "name": "Standard_NV",
+          "path": "koreacentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "koreasouth",
+      "displayName": "Korea South",
+      "updatedAt": "2026-12-08T22:14:43Z",
+      "count": 603,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "koreasouth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "koreasouth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "koreasouth/Standard_D.json",
+          "count": 171
+        },
+        {
+          "name": "Standard_DC",
+          "path": "koreasouth/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "koreasouth/Standard_DS.json",
+          "count": 24
+        },
+        {
+          "name": "Standard_E",
+          "path": "koreasouth/Standard_E.json",
+          "count": 248
+        },
+        {
+          "name": "Standard_EC",
+          "path": "koreasouth/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "koreasouth/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_L",
+          "path": "koreasouth/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "koreasouth/Standard_M.json",
+          "count": 43
+        },
+        {
+          "name": "Standard_ND",
+          "path": "koreasouth/Standard_ND.json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "malaysiawest",
+      "displayName": "Malaysia West",
+      "updatedAt": "2026-12-08T22:14:43Z",
+      "count": 738,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "malaysiawest/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "malaysiawest/Standard_B.json",
+          "count": 21
+        },
+        {
+          "name": "Standard_D",
+          "path": "malaysiawest/Standard_D.json",
+          "count": 174
+        },
+        {
+          "name": "Standard_DS",
+          "path": "malaysiawest/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "malaysiawest/Standard_E.json",
+          "count": 296
+        },
+        {
+          "name": "Standard_F",
+          "path": "malaysiawest/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "malaysiawest/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "malaysiawest/Standard_L.json",
+          "count": 28
+        },
+        {
+          "name": "Standard_M",
+          "path": "malaysiawest/Standard_M.json",
+          "count": 92
+        },
+        {
+          "name": "Standard_NC",
+          "path": "malaysiawest/Standard_NC.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_NV",
+          "path": "malaysiawest/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "mexicocentral",
+      "displayName": "Mexico Central",
+      "updatedAt": "2026-12-08T22:14:49Z",
+      "count": 896,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "mexicocentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "mexicocentral/Standard_B.json",
+          "count": 21
+        },
+        {
+          "name": "Standard_D",
+          "path": "mexicocentral/Standard_D.json",
+          "count": 262
+        },
+        {
+          "name": "Standard_DC",
+          "path": "mexicocentral/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "mexicocentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "mexicocentral/Standard_E.json",
+          "count": 396
+        },
+        {
+          "name": "Standard_EC",
+          "path": "mexicocentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "mexicocentral/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "mexicocentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "mexicocentral/Standard_L.json",
+          "count": 31
+        },
+        {
+          "name": "Standard_M",
+          "path": "mexicocentral/Standard_M.json",
+          "count": 38
+        },
+        {
+          "name": "Standard_ND",
+          "path": "mexicocentral/Standard_ND.json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "newzealandnorth",
+      "displayName": "New Zealand North",
+      "updatedAt": "2026-12-08T22:14:51Z",
+      "count": 799,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "newzealandnorth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "newzealandnorth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "newzealandnorth/Standard_D.json",
+          "count": 196
+        },
+        {
+          "name": "Standard_DS",
+          "path": "newzealandnorth/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "newzealandnorth/Standard_E.json",
+          "count": 330
+        },
+        {
+          "name": "Standard_F",
+          "path": "newzealandnorth/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "newzealandnorth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "newzealandnorth/Standard_L.json",
+          "count": 25
+        },
+        {
+          "name": "Standard_M",
+          "path": "newzealandnorth/Standard_M.json",
+          "count": 101
+        }
+      ]
+    },
+    {
+      "name": "northcentralus",
+      "displayName": "North Central US",
+      "updatedAt": "2026-12-08T22:15:16Z",
+      "count": 1259,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "northcentralus/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "northcentralus/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "northcentralus/Standard_D.json",
+          "count": 400
+        },
+        {
+          "name": "Standard_DC",
+          "path": "northcentralus/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "northcentralus/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "northcentralus/Standard_E.json",
+          "count": 434
+        },
+        {
+          "name": "Standard_EC",
+          "path": "northcentralus/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "northcentralus/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "northcentralus/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_HB",
+          "path": "northcentralus/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "northcentralus/Standard_L.json",
+          "count": 37
+        },
+        {
+          "name": "Standard_M",
+          "path": "northcentralus/Standard_M.json",
+          "count": 87
+        },
+        {
+          "name": "Standard_NC",
+          "path": "northcentralus/Standard_NC.json",
+          "count": 4
+        },
+        {
+          "name": "Standard_ND",
+          "path": "northcentralus/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NV",
+          "path": "northcentralus/Standard_NV.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "northeurope",
+      "displayName": "North Europe",
+      "updatedAt": "2026-12-08T22:15:25Z",
+      "count": 1298,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "northeurope/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "northeurope/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "northeurope/Standard_D.json",
+          "count": 354
+        },
+        {
+          "name": "Standard_DC",
+          "path": "northeurope/Standard_DC.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_DS",
+          "path": "northeurope/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "northeurope/Standard_E.json",
+          "count": 408
+        },
+        {
+          "name": "Standard_EC",
+          "path": "northeurope/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "northeurope/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "northeurope/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "northeurope/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "northeurope/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HC",
+          "path": "northeurope/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_L",
+          "path": "northeurope/Standard_L.json",
+          "count": 54
+        },
+        {
+          "name": "Standard_M",
+          "path": "northeurope/Standard_M.json",
+          "count": 105
+        },
+        {
+          "name": "Standard_NC",
+          "path": "northeurope/Standard_NC.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_NV",
+          "path": "northeurope/Standard_NV.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "norwayeast",
+      "displayName": "Norway East",
+      "updatedAt": "2026-12-08T22:14:58Z",
+      "count": 868,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "norwayeast/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "norwayeast/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "norwayeast/Standard_D.json",
+          "count": 270
+        },
+        {
+          "name": "Standard_DC",
+          "path": "norwayeast/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "norwayeast/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "norwayeast/Standard_E.json",
+          "count": 350
+        },
+        {
+          "name": "Standard_EC",
+          "path": "norwayeast/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "norwayeast/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "norwayeast/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "norwayeast/Standard_L.json",
+          "count": 31
+        },
+        {
+          "name": "Standard_M",
+          "path": "norwayeast/Standard_M.json",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "name": "norwaywest",
+      "displayName": "Norway West",
+      "updatedAt": "2026-12-08T22:15:03Z",
+      "count": 757,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "norwaywest/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "norwaywest/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "norwaywest/Standard_D.json",
+          "count": 238
+        },
+        {
+          "name": "Standard_DC",
+          "path": "norwaywest/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "norwaywest/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "norwaywest/Standard_E.json",
+          "count": 334
+        },
+        {
+          "name": "Standard_EC",
+          "path": "norwaywest/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "norwaywest/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "norwaywest/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "norwaywest/Standard_L.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "polandcentral",
+      "displayName": "Poland Central",
+      "updatedAt": "2026-12-08T22:15:16Z",
+      "count": 1049,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "polandcentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "polandcentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "polandcentral/Standard_D.json",
+          "count": 310
+        },
+        {
+          "name": "Standard_DC",
+          "path": "polandcentral/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "polandcentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "polandcentral/Standard_E.json",
+          "count": 394
+        },
+        {
+          "name": "Standard_EC",
+          "path": "polandcentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "polandcentral/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "polandcentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "polandcentral/Standard_L.json",
+          "count": 37
+        },
+        {
+          "name": "Standard_M",
+          "path": "polandcentral/Standard_M.json",
+          "count": 38
+        },
+        {
+          "name": "Standard_NC",
+          "path": "polandcentral/Standard_NC.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_ND",
+          "path": "polandcentral/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NV",
+          "path": "polandcentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "qatarcentral",
+      "displayName": "Qatar Central",
+      "updatedAt": "2026-12-08T22:15:05Z",
+      "count": 375,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "qatarcentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "qatarcentral/Standard_B.json",
+          "count": 21
+        },
+        {
+          "name": "Standard_D",
+          "path": "qatarcentral/Standard_D.json",
+          "count": 100
+        },
+        {
+          "name": "Standard_DS",
+          "path": "qatarcentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "qatarcentral/Standard_E.json",
+          "count": 157
+        },
+        {
+          "name": "Standard_F",
+          "path": "qatarcentral/Standard_F.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_HB",
+          "path": "qatarcentral/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "qatarcentral/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "qatarcentral/Standard_M.json",
+          "count": 38
+        },
+        {
+          "name": "Standard_NV",
+          "path": "qatarcentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "saudiarabiaeast",
+      "displayName": "Saudi Arabia East",
+      "updatedAt": "2026-12-08T22:15:04Z",
+      "count": 396,
+      "series": [
+        {
+          "name": "Standard_B",
+          "path": "saudiarabiaeast/Standard_B.json",
+          "count": 11
+        },
+        {
+          "name": "Standard_D",
+          "path": "saudiarabiaeast/Standard_D.json",
+          "count": 108
+        },
+        {
+          "name": "Standard_E",
+          "path": "saudiarabiaeast/Standard_E.json",
+          "count": 201
+        },
+        {
+          "name": "Standard_M",
+          "path": "saudiarabiaeast/Standard_M.json",
+          "count": 76
+        }
+      ]
+    },
+    {
+      "name": "southafricanorth",
+      "displayName": "South Africa North",
+      "updatedAt": "2026-12-08T22:15:57Z",
+      "count": 1130,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "southafricanorth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "southafricanorth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "southafricanorth/Standard_D.json",
+          "count": 364
+        },
+        {
+          "name": "Standard_DC",
+          "path": "southafricanorth/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "southafricanorth/Standard_DS.json",
+          "count": 29
+        },
+        {
+          "name": "Standard_E",
+          "path": "southafricanorth/Standard_E.json",
+          "count": 408
+        },
+        {
+          "name": "Standard_EC",
+          "path": "southafricanorth/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "southafricanorth/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "southafricanorth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "southafricanorth/Standard_L.json",
+          "count": 37
+        },
+        {
+          "name": "Standard_M",
+          "path": "southafricanorth/Standard_M.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_ND",
+          "path": "southafricanorth/Standard_ND.json",
+          "count": 1
+        },
+        {
+          "name": "Standard_NV",
+          "path": "southafricanorth/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "southafricawest",
+      "displayName": "South Africa West",
+      "updatedAt": "2026-12-08T22:15:23Z",
+      "count": 867,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "southafricawest/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "southafricawest/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "southafricawest/Standard_D.json",
+          "count": 278
+        },
+        {
+          "name": "Standard_DC",
+          "path": "southafricawest/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "southafricawest/Standard_DS.json",
+          "count": 29
+        },
+        {
+          "name": "Standard_E",
+          "path": "southafricawest/Standard_E.json",
+          "count": 350
+        },
+        {
+          "name": "Standard_EC",
+          "path": "southafricawest/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "southafricawest/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "southafricawest/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "southafricawest/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "southafricawest/Standard_M.json",
+          "count": 42
+        }
+      ]
+    },
+    {
+      "name": "southcentralus",
+      "displayName": "South Central US",
+      "updatedAt": "2026-12-08T22:16:16Z",
+      "count": 1427,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "southcentralus/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "southcentralus/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "southcentralus/Standard_D.json",
+          "count": 440
+        },
+        {
+          "name": "Standard_DC",
+          "path": "southcentralus/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "southcentralus/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "southcentralus/Standard_E.json",
+          "count": 454
+        },
+        {
+          "name": "Standard_EC",
+          "path": "southcentralus/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "southcentralus/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "southcentralus/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_HB",
+          "path": "southcentralus/Standard_HB.json",
+          "count": 23
+        },
+        {
+          "name": "Standard_HC",
+          "path": "southcentralus/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_HX",
+          "path": "southcentralus/Standard_HX.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "southcentralus/Standard_L.json",
+          "count": 66
+        },
+        {
+          "name": "Standard_M",
+          "path": "southcentralus/Standard_M.json",
+          "count": 105
+        },
+        {
+          "name": "Standard_NC",
+          "path": "southcentralus/Standard_NC.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_ND",
+          "path": "southcentralus/Standard_ND.json",
+          "count": 4
+        },
+        {
+          "name": "Standard_NP",
+          "path": "southcentralus/Standard_NP.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "southcentralus/Standard_NV.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "southeastasia",
+      "displayName": "Southeast Asia",
+      "updatedAt": "2026-12-08T22:16:05Z",
+      "count": 1296,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "southeastasia/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "southeastasia/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "southeastasia/Standard_D.json",
+          "count": 354
+        },
+        {
+          "name": "Standard_DC",
+          "path": "southeastasia/Standard_DC.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_DS",
+          "path": "southeastasia/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "southeastasia/Standard_E.json",
+          "count": 406
+        },
+        {
+          "name": "Standard_EC",
+          "path": "southeastasia/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "southeastasia/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "southeastasia/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "southeastasia/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "southeastasia/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HB",
+          "path": "southeastasia/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_HC",
+          "path": "southeastasia/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_HX",
+          "path": "southeastasia/Standard_HX.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "southeastasia/Standard_L.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_M",
+          "path": "southeastasia/Standard_M.json",
+          "count": 99
+        },
+        {
+          "name": "Standard_NC",
+          "path": "southeastasia/Standard_NC.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_NP",
+          "path": "southeastasia/Standard_NP.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "southeastasia/Standard_NV.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "southeastasia3",
+      "displayName": "Southeast Asia 3",
+      "updatedAt": "2026-12-08T22:15:31Z",
+      "count": 392,
+      "series": [
+        {
+          "name": "Standard_B",
+          "path": "southeastasia3/Standard_B.json",
+          "count": 11
+        },
+        {
+          "name": "Standard_D",
+          "path": "southeastasia3/Standard_D.json",
+          "count": 154
+        },
+        {
+          "name": "Standard_E",
+          "path": "southeastasia3/Standard_E.json",
+          "count": 227
+        }
+      ]
+    },
+    {
+      "name": "southindia",
+      "displayName": "South India",
+      "updatedAt": "2026-12-08T22:15:56Z",
+      "count": 930,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "southindia/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "southindia/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "southindia/Standard_D.json",
+          "count": 254
+        },
+        {
+          "name": "Standard_DC",
+          "path": "southindia/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "southindia/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "southindia/Standard_E.json",
+          "count": 335
+        },
+        {
+          "name": "Standard_EC",
+          "path": "southindia/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "southindia/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "southindia/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "southindia/Standard_L.json",
+          "count": 21
+        },
+        {
+          "name": "Standard_M",
+          "path": "southindia/Standard_M.json",
+          "count": 105
+        },
+        {
+          "name": "Standard_NC",
+          "path": "southindia/Standard_NC.json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "spaincentral",
+      "displayName": "Spain Central",
+      "updatedAt": "2026-12-08T22:15:56Z",
+      "count": 1142,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "spaincentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "spaincentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "spaincentral/Standard_D.json",
+          "count": 350
+        },
+        {
+          "name": "Standard_DC",
+          "path": "spaincentral/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "spaincentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "spaincentral/Standard_E.json",
+          "count": 416
+        },
+        {
+          "name": "Standard_EC",
+          "path": "spaincentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "spaincentral/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "spaincentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "spaincentral/Standard_L.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_M",
+          "path": "spaincentral/Standard_M.json",
+          "count": 58
+        },
+        {
+          "name": "Standard_NC",
+          "path": "spaincentral/Standard_NC.json",
+          "count": 15
+        },
+        {
+          "name": "Standard_ND",
+          "path": "spaincentral/Standard_ND.json",
+          "count": 1
+        },
+        {
+          "name": "Standard_NV",
+          "path": "spaincentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "swedencentral",
+      "displayName": "Sweden Central",
+      "updatedAt": "2026-12-08T22:16:14Z",
+      "count": 1344,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "swedencentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "swedencentral/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "swedencentral/Standard_D.json",
+          "count": 424
+        },
+        {
+          "name": "Standard_DC",
+          "path": "swedencentral/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "swedencentral/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "swedencentral/Standard_E.json",
+          "count": 454
+        },
+        {
+          "name": "Standard_EC",
+          "path": "swedencentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "swedencentral/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "swedencentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_HB",
+          "path": "swedencentral/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_HX",
+          "path": "swedencentral/Standard_HX.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "swedencentral/Standard_L.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_M",
+          "path": "swedencentral/Standard_M.json",
+          "count": 125
+        },
+        {
+          "name": "Standard_NC",
+          "path": "swedencentral/Standard_NC.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_ND",
+          "path": "swedencentral/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NG",
+          "path": "swedencentral/Standard_NG.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "swedencentral/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "swedensouth",
+      "displayName": "Sweden South",
+      "updatedAt": "2026-12-08T22:16:17Z",
+      "count": 458,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "swedensouth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "swedensouth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "swedensouth/Standard_D.json",
+          "count": 133
+        },
+        {
+          "name": "Standard_DC",
+          "path": "swedensouth/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "swedensouth/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "swedensouth/Standard_E.json",
+          "count": 213
+        },
+        {
+          "name": "Standard_EC",
+          "path": "swedensouth/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "swedensouth/Standard_F.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_L",
+          "path": "swedensouth/Standard_L.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "switzerlandnorth",
+      "displayName": "Switzerland North",
+      "updatedAt": "2026-12-08T22:16:37Z",
+      "count": 1166,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "switzerlandnorth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "switzerlandnorth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "switzerlandnorth/Standard_D.json",
+          "count": 310
+        },
+        {
+          "name": "Standard_DC",
+          "path": "switzerlandnorth/Standard_DC.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_DS",
+          "path": "switzerlandnorth/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "switzerlandnorth/Standard_E.json",
+          "count": 396
+        },
+        {
+          "name": "Standard_EC",
+          "path": "switzerlandnorth/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "switzerlandnorth/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "switzerlandnorth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "switzerlandnorth/Standard_L.json",
+          "count": 37
+        },
+        {
+          "name": "Standard_M",
+          "path": "switzerlandnorth/Standard_M.json",
+          "count": 105
+        },
+        {
+          "name": "Standard_NC",
+          "path": "switzerlandnorth/Standard_NC.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_NV",
+          "path": "switzerlandnorth/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "switzerlandwest",
+      "displayName": "Switzerland West",
+      "updatedAt": "2026-12-08T22:16:14Z",
+      "count": 848,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "switzerlandwest/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "switzerlandwest/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "switzerlandwest/Standard_D.json",
+          "count": 270
+        },
+        {
+          "name": "Standard_DC",
+          "path": "switzerlandwest/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "switzerlandwest/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "switzerlandwest/Standard_E.json",
+          "count": 350
+        },
+        {
+          "name": "Standard_EC",
+          "path": "switzerlandwest/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "switzerlandwest/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "switzerlandwest/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "switzerlandwest/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "switzerlandwest/Standard_M.json",
+          "count": 43
+        }
+      ]
+    },
+    {
+      "name": "taiwannorth",
+      "displayName": "Taiwan North",
+      "updatedAt": "2026-12-08T22:16:36Z",
+      "count": 756,
+      "series": [
+        {
+          "name": "Standard_B",
+          "path": "taiwannorth/Standard_B.json",
+          "count": 22
+        },
+        {
+          "name": "Standard_D",
+          "path": "taiwannorth/Standard_D.json",
+          "count": 228
+        },
+        {
+          "name": "Standard_DC",
+          "path": "taiwannorth/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_E",
+          "path": "taiwannorth/Standard_E.json",
+          "count": 312
+        },
+        {
+          "name": "Standard_EC",
+          "path": "taiwannorth/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "taiwannorth/Standard_F.json",
+          "count": 21
+        },
+        {
+          "name": "Standard_FX",
+          "path": "taiwannorth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "taiwannorth/Standard_L.json",
+          "count": 15
+        },
+        {
+          "name": "Standard_M",
+          "path": "taiwannorth/Standard_M.json",
+          "count": 74
+        }
+      ]
+    },
+    {
+      "name": "taiwannorthwest",
+      "displayName": "Taiwan Northwest",
+      "updatedAt": "2026-12-08T22:16:26Z",
+      "count": 256,
+      "series": [
+        {
+          "name": "Standard_B",
+          "path": "taiwannorthwest/Standard_B.json",
+          "count": 11
+        },
+        {
+          "name": "Standard_D",
+          "path": "taiwannorthwest/Standard_D.json",
+          "count": 90
+        },
+        {
+          "name": "Standard_E",
+          "path": "taiwannorthwest/Standard_E.json",
+          "count": 155
+        }
+      ]
+    },
+    {
+      "name": "uaecentral",
+      "displayName": "UAE Central",
+      "updatedAt": "2026-12-08T22:16:27Z",
+      "count": 836,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "uaecentral/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "uaecentral/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "uaecentral/Standard_D.json",
+          "count": 246
+        },
+        {
+          "name": "Standard_DC",
+          "path": "uaecentral/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "uaecentral/Standard_DS.json",
+          "count": 25
+        },
+        {
+          "name": "Standard_E",
+          "path": "uaecentral/Standard_E.json",
+          "count": 334
+        },
+        {
+          "name": "Standard_EC",
+          "path": "uaecentral/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "uaecentral/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "uaecentral/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "uaecentral/Standard_L.json",
+          "count": 6
+        },
+        {
+          "name": "Standard_M",
+          "path": "uaecentral/Standard_M.json",
+          "count": 47
+        }
+      ]
+    },
+    {
+      "name": "uaenorth",
+      "displayName": "UAE North",
+      "updatedAt": "2026-12-08T22:16:58Z",
+      "count": 1165,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "uaenorth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "uaenorth/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "uaenorth/Standard_D.json",
+          "count": 310
+        },
+        {
+          "name": "Standard_DC",
+          "path": "uaenorth/Standard_DC.json",
+          "count": 48
+        },
+        {
+          "name": "Standard_DS",
+          "path": "uaenorth/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "uaenorth/Standard_E.json",
+          "count": 394
+        },
+        {
+          "name": "Standard_EC",
+          "path": "uaenorth/Standard_EC.json",
+          "count": 36
+        },
+        {
+          "name": "Standard_F",
+          "path": "uaenorth/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "uaenorth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_HB",
+          "path": "uaenorth/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "uaenorth/Standard_L.json",
+          "count": 31
+        },
+        {
+          "name": "Standard_M",
+          "path": "uaenorth/Standard_M.json",
+          "count": 105
+        },
+        {
+          "name": "Standard_NC",
+          "path": "uaenorth/Standard_NC.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_ND",
+          "path": "uaenorth/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NV",
+          "path": "uaenorth/Standard_NV.json",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "uksouth",
+      "displayName": "UK South",
+      "updatedAt": "2026-12-08T22:17:13Z",
+      "count": 1363,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "uksouth/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "uksouth/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "uksouth/Standard_D.json",
+          "count": 440
+        },
+        {
+          "name": "Standard_DC",
+          "path": "uksouth/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "uksouth/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "uksouth/Standard_E.json",
+          "count": 440
+        },
+        {
+          "name": "Standard_EC",
+          "path": "uksouth/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "uksouth/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "uksouth/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "uksouth/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "uksouth/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HB",
+          "path": "uksouth/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "uksouth/Standard_L.json",
+          "count": 58
+        },
+        {
+          "name": "Standard_M",
+          "path": "uksouth/Standard_M.json",
+          "count": 89
+        },
+        {
+          "name": "Standard_NC",
+          "path": "uksouth/Standard_NC.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_ND",
+          "path": "uksouth/Standard_ND.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NG",
+          "path": "uksouth/Standard_NG.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "uksouth/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "ukwest",
+      "displayName": "UK West",
+      "updatedAt": "2026-12-08T22:16:43Z",
+      "count": 916,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "ukwest/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "ukwest/Standard_B.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_D",
+          "path": "ukwest/Standard_D.json",
+          "count": 286
+        },
+        {
+          "name": "Standard_DC",
+          "path": "ukwest/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "ukwest/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "ukwest/Standard_E.json",
+          "count": 350
+        },
+        {
+          "name": "Standard_EC",
+          "path": "ukwest/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "ukwest/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "ukwest/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "ukwest/Standard_L.json",
+          "count": 30
+        },
+        {
+          "name": "Standard_M",
+          "path": "ukwest/Standard_M.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_ND",
+          "path": "ukwest/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NV",
+          "path": "ukwest/Standard_NV.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "westcentralus",
+      "displayName": "West Central US",
+      "updatedAt": "2026-12-08T22:16:47Z",
+      "count": 887,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "westcentralus/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "westcentralus/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "westcentralus/Standard_D.json",
+          "count": 306
+        },
+        {
+          "name": "Standard_DC",
+          "path": "westcentralus/Standard_DC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_DS",
+          "path": "westcentralus/Standard_DS.json",
+          "count": 25
+        },
+        {
+          "name": "Standard_E",
+          "path": "westcentralus/Standard_E.json",
+          "count": 361
+        },
+        {
+          "name": "Standard_EC",
+          "path": "westcentralus/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "westcentralus/Standard_F.json",
+          "count": 39
+        },
+        {
+          "name": "Standard_FX",
+          "path": "westcentralus/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_L",
+          "path": "westcentralus/Standard_L.json",
+          "count": 23
+        },
+        {
+          "name": "Standard_ND",
+          "path": "westcentralus/Standard_ND.json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "westeurope",
+      "displayName": "West Europe",
+      "updatedAt": "2026-12-08T22:17:52Z",
+      "count": 1436,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "westeurope/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "westeurope/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "westeurope/Standard_D.json",
+          "count": 400
+        },
+        {
+          "name": "Standard_DC",
+          "path": "westeurope/Standard_DC.json",
+          "count": 66
+        },
+        {
+          "name": "Standard_DS",
+          "path": "westeurope/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "westeurope/Standard_E.json",
+          "count": 420
+        },
+        {
+          "name": "Standard_EC",
+          "path": "westeurope/Standard_EC.json",
+          "count": 50
+        },
+        {
+          "name": "Standard_F",
+          "path": "westeurope/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "westeurope/Standard_FX.json",
+          "count": 57
+        },
+        {
+          "name": "Standard_G",
+          "path": "westeurope/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "westeurope/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HB",
+          "path": "westeurope/Standard_HB.json",
+          "count": 10
+        },
+        {
+          "name": "Standard_HC",
+          "path": "westeurope/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_L",
+          "path": "westeurope/Standard_L.json",
+          "count": 58
+        },
+        {
+          "name": "Standard_M",
+          "path": "westeurope/Standard_M.json",
+          "count": 121
+        },
+        {
+          "name": "Standard_NC",
+          "path": "westeurope/Standard_NC.json",
+          "count": 13
+        },
+        {
+          "name": "Standard_NCC",
+          "path": "westeurope/Standard_NCC.json",
+          "count": 1
+        },
+        {
+          "name": "Standard_ND",
+          "path": "westeurope/Standard_ND.json",
+          "count": 4
+        },
+        {
+          "name": "Standard_NG",
+          "path": "westeurope/Standard_NG.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NP",
+          "path": "westeurope/Standard_NP.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "westeurope/Standard_NV.json",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "name": "westindia",
+      "displayName": "West India",
+      "updatedAt": "2026-12-08T22:16:58Z",
+      "count": 199,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "westindia/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "westindia/Standard_B.json",
+          "count": 10
+        },
+        {
+          "name": "Standard_D",
+          "path": "westindia/Standard_D.json",
+          "count": 68
+        },
+        {
+          "name": "Standard_DS",
+          "path": "westindia/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "westindia/Standard_E.json",
+          "count": 63
+        },
+        {
+          "name": "Standard_F",
+          "path": "westindia/Standard_F.json",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "name": "westus",
+      "displayName": "West US",
+      "updatedAt": "2026-12-08T22:17:45Z",
+      "count": 1339,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "westus/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "westus/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "westus/Standard_D.json",
+          "count": 400
+        },
+        {
+          "name": "Standard_DC",
+          "path": "westus/Standard_DC.json",
+          "count": 66
+        },
+        {
+          "name": "Standard_DS",
+          "path": "westus/Standard_DS.json",
+          "count": 33
+        },
+        {
+          "name": "Standard_E",
+          "path": "westus/Standard_E.json",
+          "count": 434
+        },
+        {
+          "name": "Standard_EC",
+          "path": "westus/Standard_EC.json",
+          "count": 50
+        },
+        {
+          "name": "Standard_F",
+          "path": "westus/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "westus/Standard_FX.json",
+          "count": 52
+        },
+        {
+          "name": "Standard_G",
+          "path": "westus/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "westus/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_L",
+          "path": "westus/Standard_L.json",
+          "count": 58
+        },
+        {
+          "name": "Standard_M",
+          "path": "westus/Standard_M.json",
+          "count": 47
+        },
+        {
+          "name": "Standard_NC",
+          "path": "westus/Standard_NC.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_ND",
+          "path": "westus/Standard_ND.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "westus/Standard_NV.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "westus2",
+      "displayName": "West US 2",
+      "updatedAt": "2026-12-08T22:17:55Z",
+      "count": 1448,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "westus2/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "westus2/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "westus2/Standard_D.json",
+          "count": 432
+        },
+        {
+          "name": "Standard_DC",
+          "path": "westus2/Standard_DC.json",
+          "count": 32
+        },
+        {
+          "name": "Standard_DS",
+          "path": "westus2/Standard_DS.json",
+          "count": 25
+        },
+        {
+          "name": "Standard_E",
+          "path": "westus2/Standard_E.json",
+          "count": 454
+        },
+        {
+          "name": "Standard_EC",
+          "path": "westus2/Standard_EC.json",
+          "count": 16
+        },
+        {
+          "name": "Standard_F",
+          "path": "westus2/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "westus2/Standard_FX.json",
+          "count": 57
+        },
+        {
+          "name": "Standard_G",
+          "path": "westus2/Standard_G.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_GS",
+          "path": "westus2/Standard_GS.json",
+          "count": 9
+        },
+        {
+          "name": "Standard_HB",
+          "path": "westus2/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_HC",
+          "path": "westus2/Standard_HC.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_L",
+          "path": "westus2/Standard_L.json",
+          "count": 68
+        },
+        {
+          "name": "Standard_M",
+          "path": "westus2/Standard_M.json",
+          "count": 142
+        },
+        {
+          "name": "Standard_NC",
+          "path": "westus2/Standard_NC.json",
+          "count": 18
+        },
+        {
+          "name": "Standard_ND",
+          "path": "westus2/Standard_ND.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_NP",
+          "path": "westus2/Standard_NP.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "westus2/Standard_NV.json",
+          "count": 10
+        },
+        {
+          "name": "Standard_PB",
+          "path": "westus2/Standard_PB.json",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "westus3",
+      "displayName": "West US 3",
+      "updatedAt": "2026-12-08T22:18:06Z",
+      "count": 1401,
+      "series": [
+        {
+          "name": "Standard_A",
+          "path": "westus3/Standard_A.json",
+          "count": 7
+        },
+        {
+          "name": "Standard_B",
+          "path": "westus3/Standard_B.json",
+          "count": 41
+        },
+        {
+          "name": "Standard_D",
+          "path": "westus3/Standard_D.json",
+          "count": 424
+        },
+        {
+          "name": "Standard_DC",
+          "path": "westus3/Standard_DC.json",
+          "count": 34
+        },
+        {
+          "name": "Standard_DS",
+          "path": "westus3/Standard_DS.json",
+          "count": 17
+        },
+        {
+          "name": "Standard_E",
+          "path": "westus3/Standard_E.json",
+          "count": 455
+        },
+        {
+          "name": "Standard_EC",
+          "path": "westus3/Standard_EC.json",
+          "count": 30
+        },
+        {
+          "name": "Standard_F",
+          "path": "westus3/Standard_F.json",
+          "count": 115
+        },
+        {
+          "name": "Standard_FX",
+          "path": "westus3/Standard_FX.json",
+          "count": 57
+        },
+        {
+          "name": "Standard_HB",
+          "path": "westus3/Standard_HB.json",
+          "count": 5
+        },
+        {
+          "name": "Standard_L",
+          "path": "westus3/Standard_L.json",
+          "count": 70
+        },
+        {
+          "name": "Standard_M",
+          "path": "westus3/Standard_M.json",
+          "count": 123
+        },
+        {
+          "name": "Standard_NC",
+          "path": "westus3/Standard_NC.json",
+          "count": 12
+        },
+        {
+          "name": "Standard_ND",
+          "path": "westus3/Standard_ND.json",
+          "count": 2
+        },
+        {
+          "name": "Standard_NG",
+          "path": "westus3/Standard_NG.json",
+          "count": 3
+        },
+        {
+          "name": "Standard_NV",
+          "path": "westus3/Standard_NV.json",
+          "count": 6
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-08T02:53:51Z",
+  "updatedAt": "2026-12-08T22:18:45Z",
   "skuSource": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
   "publicCatalogSource": "https://prices.azure.com/api/retail/prices"
 }

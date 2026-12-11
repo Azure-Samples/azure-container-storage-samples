@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "region": "eastus",
   "series": "Standard_FX",
-  "updatedAt": "2026-12-08T02:53:51Z",
+  "updatedAt": "2026-12-08T22:07:32Z",
   "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
   "sizes": [
     {
@@ -70,7 +70,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fx-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fx-series.md#L96",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -102,7 +102,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L113",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -134,7 +134,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L96",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -254,7 +254,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L114",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -286,7 +286,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L97",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -406,7 +406,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fx-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fx-series.md#L97",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -438,7 +438,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L115",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -470,7 +470,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L98",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -502,7 +502,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L110",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -534,7 +534,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L93",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -654,7 +654,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L116",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -686,7 +686,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L99",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -718,7 +718,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fx-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fx-series.md#L98",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -882,7 +882,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fx-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fx-series.md#L99",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -914,7 +914,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L117",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -946,7 +946,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L100",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -978,7 +978,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fx-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fx-series.md#L95",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1010,7 +1010,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L111",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1042,7 +1042,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L94",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1162,7 +1162,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L118",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1194,7 +1194,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L101",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1314,7 +1314,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L112",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1346,7 +1346,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L95",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1466,7 +1466,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmdsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmdsv2-series.md#L119",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1498,7 +1498,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/compute-optimized/fxmsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/compute-optimized/fxmsv2-series.md#L102",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,

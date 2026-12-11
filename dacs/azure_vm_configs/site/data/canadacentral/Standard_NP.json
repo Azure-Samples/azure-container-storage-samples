@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "region": "canadacentral",
+  "series": "Standard_NP",
+  "updatedAt": "2026-12-08T22:14:04Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_NP10s",
+      "region": "canadacentral",
+      "series": "Standard_NP",
+      "family": "standardNPSFamily",
+      "vcpus": 10,
+      "availableVcpus": 10,
+      "memoryGiB": 168,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 736.0,
+      "networkMbps": 7500.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 7500.0,
+          "text": "7,500",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/fpga-accelerated/np-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/fpga-accelerated/np-series.md#L95",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 4,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NP20s",
+      "region": "canadacentral",
+      "series": "Standard_NP",
+      "family": "standardNPSFamily",
+      "vcpus": 20,
+      "availableVcpus": 20,
+      "memoryGiB": 336,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 1474.0,
+      "networkMbps": 15000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 15000.0,
+          "text": "15,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/fpga-accelerated/np-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/fpga-accelerated/np-series.md#L96",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 2
+    },
+    {
+      "name": "Standard_NP40s",
+      "region": "canadacentral",
+      "series": "Standard_NP",
+      "family": "standardNPSFamily",
+      "vcpus": 40,
+      "availableVcpus": 40,
+      "memoryGiB": 672,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 2948.0,
+      "networkMbps": 30000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 30000.0,
+          "text": "30,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/fpga-accelerated/np-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/fpga-accelerated/np-series.md#L97",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": 4
+    }
+  ]
+}

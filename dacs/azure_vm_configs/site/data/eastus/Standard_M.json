@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "region": "eastus",
   "series": "Standard_M",
-  "updatedAt": "2026-12-08T02:53:51Z",
+  "updatedAt": "2026-12-08T22:07:32Z",
   "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
   "sizes": [
     {
@@ -26,7 +26,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L137",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -168,7 +168,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L123",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -200,7 +200,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L119",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -232,7 +232,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbsv3-series.md#L94",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -264,7 +264,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv2-mm-series.md#L110",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -296,7 +296,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv2-mm-series.md#L109",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -314,7 +314,7 @@
       "family": "standardMDSMediumMemoryv4Family",
       "vcpus": 128,
       "availableVcpus": 128,
-      "memoryGiB": 1946,
+      "memoryGiB": 1944,
       "localNvmeGiB": 4400.0,
       "localNvmeDisks": 2,
       "tempStorageGiB": 0.0,
@@ -328,7 +328,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv4-series.md#L108",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -346,7 +346,7 @@
       "family": "StandardMSMediumMemoryv4Family",
       "vcpus": 128,
       "availableVcpus": 128,
-      "memoryGiB": 1946,
+      "memoryGiB": 1944,
       "localNvmeGiB": null,
       "localNvmeDisks": null,
       "tempStorageGiB": 0.0,
@@ -360,7 +360,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv4-series.md#L94",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -392,7 +392,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L138",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -424,7 +424,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L134",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -456,7 +456,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv2-mm-series.md#L98",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -488,7 +488,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L129",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 15,
@@ -520,7 +520,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L107",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 15,
@@ -552,7 +552,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L133",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -584,7 +584,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv2-mm-series.md#L97",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -616,7 +616,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-mm-series.md#L102",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -648,7 +648,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-mm-series.md#L85",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -724,7 +724,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L114",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -756,7 +756,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbsv3-series.md#L89",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -788,7 +788,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv4-series.md#L103",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -820,7 +820,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv4-series.md#L89",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -852,7 +852,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L126",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -884,7 +884,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L124",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -916,7 +916,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L102",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1036,7 +1036,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L124",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1068,7 +1068,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L120",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1100,7 +1100,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbsv3-series.md#L95",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1132,7 +1132,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-mm-series.md#L107",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1164,7 +1164,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-mm-series.md#L108",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1196,7 +1196,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-mm-series.md#L90",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1228,7 +1228,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-mm-series.md#L91",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1260,7 +1260,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv2-mm-series.md#L112",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1292,7 +1292,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv2-mm-series.md#L111",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1324,7 +1324,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv2-mm-series.md#L100",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1356,7 +1356,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv2-mm-series.md#L99",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1388,7 +1388,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv4-series.md#L109",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1420,7 +1420,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv4-series.md#L95",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1452,7 +1452,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L120",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1484,7 +1484,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L98",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1516,7 +1516,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mv2-series.md#L97",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1548,7 +1548,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mv2-series.md#L96",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1580,7 +1580,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-mm-series.md#L103",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1612,7 +1612,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-mm-series.md#L86",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1644,7 +1644,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv4-series.md#L110",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1676,7 +1676,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv4-series.md#L96",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1708,7 +1708,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L121",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 3,
@@ -1740,7 +1740,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L99",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 3,
@@ -1816,7 +1816,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L115",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1848,7 +1848,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbsv3-series.md#L90",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1880,7 +1880,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv2-mm-series.md#L106",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1898,7 +1898,7 @@
       "family": "standardMDSMediumMemoryv4Family",
       "vcpus": 32,
       "availableVcpus": 32,
-      "memoryGiB": 480,
+      "memoryGiB": 512,
       "localNvmeGiB": 1100.0,
       "localNvmeDisks": 1,
       "tempStorageGiB": 0.0,
@@ -1912,7 +1912,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv4-series.md#L104",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1944,7 +1944,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L128",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -1962,7 +1962,7 @@
       "family": "StandardMSMediumMemoryv4Family",
       "vcpus": 32,
       "availableVcpus": 32,
-      "memoryGiB": 480,
+      "memoryGiB": 512,
       "localNvmeGiB": null,
       "localNvmeDisks": null,
       "tempStorageGiB": 0.0,
@@ -1976,7 +1976,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv4-series.md#L90",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2008,7 +2008,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L129",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2040,7 +2040,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv2-mm-series.md#L94",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2072,7 +2072,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L125",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2104,7 +2104,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L103",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2136,7 +2136,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L127",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2234,7 +2234,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbsv3-series.md#L96",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2310,7 +2310,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L138",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 40000.0,
@@ -2319,7 +2319,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L149",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2351,7 +2351,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L139",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 40000.0,
@@ -2360,7 +2360,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L150",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2414,7 +2414,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mv2-series.md#L100",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2512,7 +2512,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L112",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 40000.0,
@@ -2521,7 +2521,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L122",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2553,7 +2553,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mv2-series.md#L99",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2585,7 +2585,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L113",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 40000.0,
@@ -2594,7 +2594,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L123",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2670,7 +2670,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mv2-series.md#L98",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2702,7 +2702,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L116",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 24000.0,
@@ -2711,7 +2711,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv4-series.md#L116",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2743,7 +2743,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbsv3-series.md#L91",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2775,7 +2775,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-mm-series.md#L104",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2807,7 +2807,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv4-series.md#L105",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2839,7 +2839,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv4-series.md#L91",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2871,7 +2871,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L126",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2903,7 +2903,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L104",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2935,7 +2935,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-mm-series.md#L87",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -2967,7 +2967,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L122",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -2999,7 +2999,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L100",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -3031,7 +3031,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L140",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 40000.0,
@@ -3040,7 +3040,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L151",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3072,7 +3072,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L114",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 40000.0,
@@ -3081,7 +3081,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L124",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3113,7 +3113,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L135",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3211,7 +3211,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L121",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3243,7 +3243,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L117",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3275,7 +3275,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbsv3-series.md#L92",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3307,7 +3307,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv2-mm-series.md#L108",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3339,7 +3339,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv2-mm-series.md#L107",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3357,7 +3357,7 @@
       "family": "standardMDSMediumMemoryv4Family",
       "vcpus": 64,
       "availableVcpus": 64,
-      "memoryGiB": 974,
+      "memoryGiB": 1024,
       "localNvmeGiB": 2200.0,
       "localNvmeDisks": 2,
       "tempStorageGiB": 0.0,
@@ -3371,7 +3371,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv4-series.md#L106",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3403,7 +3403,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L131",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3421,7 +3421,7 @@
       "family": "StandardMSMediumMemoryv4Family",
       "vcpus": 64,
       "availableVcpus": 64,
-      "memoryGiB": 974,
+      "memoryGiB": 1024,
       "localNvmeGiB": null,
       "localNvmeDisks": null,
       "tempStorageGiB": 0.0,
@@ -3435,7 +3435,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv4-series.md#L92",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3467,7 +3467,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L136",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3499,7 +3499,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L132",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3531,7 +3531,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv2-mm-series.md#L96",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3563,7 +3563,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L127",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 15,
@@ -3595,7 +3595,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L105",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 15,
@@ -3627,7 +3627,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L130",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3659,7 +3659,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv2-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv2-mm-series.md#L95",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3735,7 +3735,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L141",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 100000.0,
@@ -3744,7 +3744,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L152",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3776,7 +3776,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L142",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 100000.0,
@@ -3785,7 +3785,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-hm-series.md#L153",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3817,7 +3817,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L116",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 100000.0,
@@ -3826,7 +3826,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L126",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3858,7 +3858,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L115",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         },
         {
           "mbps": 100000.0,
@@ -3867,7 +3867,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-hm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-hm-series.md#L125",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -3899,7 +3899,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L128",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 15,
@@ -3931,7 +3931,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L106",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 15,
@@ -3963,7 +3963,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/m-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/m-series.md#L125",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -3995,7 +3995,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpdsv4-series.md#L123",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -4027,7 +4027,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mpsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mpsv4-series.md#L101",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -4081,7 +4081,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L122",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -4113,7 +4113,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbdsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbdsv3-series.md#L118",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -4145,7 +4145,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mbsv3-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mbsv3-series.md#L93",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -4177,7 +4177,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-mm-series.md#L105",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -4209,7 +4209,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv3-mm-series.md#L106",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -4241,7 +4241,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/mdsv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/mdsv4-series.md#L107",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -4273,7 +4273,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv4-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv4-series.md#L93",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -4305,7 +4305,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-mm-series.md#L88",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
@@ -4337,7 +4337,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/memory-optimized/msv3-mm-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/memory-optimized/msv3-mm-series.md#L89",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 8,
