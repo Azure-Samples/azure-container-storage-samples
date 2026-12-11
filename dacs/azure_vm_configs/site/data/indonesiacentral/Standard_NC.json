@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "region": "indonesiacentral",
+  "series": "Standard_NC",
+  "updatedAt": "2026-12-08T22:14:08Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_NC40ads_H100_v5",
+      "region": "indonesiacentral",
+      "series": "Standard_NC",
+      "family": "StandardNCadsH100v5Family",
+      "vcpus": 40,
+      "availableVcpus": 40,
+      "memoryGiB": 320,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 1,
+      "tempStorageGiB": 128.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ncadsh100v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ncadsh100v5-series.md#L86",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 2,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NC80adis_H100_v5",
+      "region": "indonesiacentral",
+      "series": "Standard_NC",
+      "family": "StandardNCadsH100v5Family",
+      "vcpus": 80,
+      "availableVcpus": 80,
+      "memoryGiB": 640,
+      "localNvmeGiB": 7152.557,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 256.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ncadsh100v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ncadsh100v5-series.md#L87",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 2
+    }
+  ]
+}

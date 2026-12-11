@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "region": "francecentral",
+  "series": "Standard_NC",
+  "updatedAt": "2026-12-08T22:14:06Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_NC16as_T4_v3",
+      "region": "francecentral",
+      "series": "Standard_NC",
+      "family": "Standard NCASv3_T4 Family",
+      "vcpus": 16,
+      "availableVcpus": 16,
+      "memoryGiB": 110,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 352.0,
+      "networkMbps": 8000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 8000.0,
+          "text": "8,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ncast4v3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ncast4v3-series.md#L94",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NC24ads_A100_v4",
+      "region": "francecentral",
+      "series": "Standard_NC",
+      "family": "StandardNCADSA100v4Family",
+      "vcpus": 24,
+      "availableVcpus": 24,
+      "memoryGiB": 220,
+      "localNvmeGiB": 894.069,
+      "localNvmeDisks": 1,
+      "tempStorageGiB": 64.0,
+      "networkMbps": 20000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 20000.0,
+          "text": "20,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nca100v4-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nca100v4-series.md#L92",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 2,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NC48ads_A100_v4",
+      "region": "francecentral",
+      "series": "Standard_NC",
+      "family": "StandardNCADSA100v4Family",
+      "vcpus": 48,
+      "availableVcpus": 48,
+      "memoryGiB": 440,
+      "localNvmeGiB": 1788.139,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 128.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nca100v4-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nca100v4-series.md#L93",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 4,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 2
+    },
+    {
+      "name": "Standard_NC4as_T4_v3",
+      "region": "francecentral",
+      "series": "Standard_NC",
+      "family": "Standard NCASv3_T4 Family",
+      "vcpus": 4,
+      "availableVcpus": 4,
+      "memoryGiB": 28,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 176.0,
+      "networkMbps": 8000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 8000.0,
+          "text": "8,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ncast4v3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ncast4v3-series.md#L92",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 4,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NC64as_T4_v3",
+      "region": "francecentral",
+      "series": "Standard_NC",
+      "family": "Standard NCASv3_T4 Family",
+      "vcpus": 64,
+      "availableVcpus": 64,
+      "memoryGiB": 440,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 2816.0,
+      "networkMbps": 32000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 32000.0,
+          "text": "32,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ncast4v3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ncast4v3-series.md#L95",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": 4
+    },
+    {
+      "name": "Standard_NC8as_T4_v3",
+      "region": "francecentral",
+      "series": "Standard_NC",
+      "family": "Standard NCASv3_T4 Family",
+      "vcpus": 8,
+      "availableVcpus": 8,
+      "memoryGiB": 56,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 352.0,
+      "networkMbps": 8000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 8000.0,
+          "text": "8,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ncast4v3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ncast4v3-series.md#L93",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 1
+    },
+    {
+      "name": "Standard_NC96ads_A100_v4",
+      "region": "francecentral",
+      "series": "Standard_NC",
+      "family": "StandardNCADSA100v4Family",
+      "vcpus": 96,
+      "availableVcpus": 96,
+      "memoryGiB": 880,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 4,
+      "tempStorageGiB": 256.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nca100v4-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nca100v4-series.md#L94",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": 4
+    }
+  ]
+}

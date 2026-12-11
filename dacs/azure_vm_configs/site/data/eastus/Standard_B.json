@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "region": "eastus",
   "series": "Standard_B",
-  "updatedAt": "2026-12-08T02:53:51Z",
+  "updatedAt": "2026-12-08T22:07:32Z",
   "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
   "sizes": [
     {
@@ -48,7 +48,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L127",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -80,7 +80,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L128",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -112,7 +112,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L128",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -166,7 +166,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L121",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -198,7 +198,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L122",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -230,7 +230,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L129",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -350,7 +350,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L121",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -382,7 +382,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L122",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -414,7 +414,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L120",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -446,7 +446,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L122",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -500,7 +500,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L115",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -532,7 +532,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L116",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -564,7 +564,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L114",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -618,7 +618,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L123",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -650,7 +650,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L121",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -682,7 +682,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L129",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -714,7 +714,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L130",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -746,7 +746,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L130",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -778,7 +778,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L131",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -810,7 +810,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L123",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 3,
@@ -842,7 +842,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L124",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 3,
@@ -874,7 +874,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L124",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 3,
@@ -928,7 +928,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L117",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -960,7 +960,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L118",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -992,7 +992,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L125",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 3,
@@ -1024,7 +1024,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L125",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1056,7 +1056,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/basv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/basv2-series.md#L126",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1088,7 +1088,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L126",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,
@@ -1142,7 +1142,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L119",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1174,7 +1174,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bpsv2-series.md#L120",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 2,
@@ -1206,7 +1206,7 @@
           "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series",
           "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/general-purpose/bsv2-series.md#L127",
           "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
-          "fetchedAt": "2026-12-08T02:53:53Z"
+          "fetchedAt": "2026-12-08T22:00:50Z"
         }
       ],
       "maxNics": 4,

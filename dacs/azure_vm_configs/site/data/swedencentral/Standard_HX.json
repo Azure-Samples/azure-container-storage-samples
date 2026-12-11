@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 2,
+  "region": "swedencentral",
+  "series": "Standard_HX",
+  "updatedAt": "2026-12-08T22:16:14Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_HX176-144rs",
+      "region": "swedencentral",
+      "series": "Standard_HX",
+      "family": "standardHXFamily",
+      "vcpus": 176,
+      "availableVcpus": 144,
+      "memoryGiB": 1408,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hx-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hx-series.md#L96",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HX176-24rs",
+      "region": "swedencentral",
+      "series": "Standard_HX",
+      "family": "standardHXFamily",
+      "vcpus": 176,
+      "availableVcpus": 24,
+      "memoryGiB": 1408,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hx-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hx-series.md#L99",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HX176-48rs",
+      "region": "swedencentral",
+      "series": "Standard_HX",
+      "family": "standardHXFamily",
+      "vcpus": 176,
+      "availableVcpus": 48,
+      "memoryGiB": 1408,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hx-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hx-series.md#L98",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HX176-96rs",
+      "region": "swedencentral",
+      "series": "Standard_HX",
+      "family": "standardHXFamily",
+      "vcpus": 176,
+      "availableVcpus": 96,
+      "memoryGiB": 1408,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hx-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hx-series.md#L97",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HX176rs",
+      "region": "swedencentral",
+      "series": "Standard_HX",
+      "family": "standardHXFamily",
+      "vcpus": 176,
+      "availableVcpus": 176,
+      "memoryGiB": 1408,
+      "localNvmeGiB": 3576.278,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hx-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hx-series.md#L95",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    }
+  ]
+}

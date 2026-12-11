@@ -100,7 +100,7 @@ def parse_network_table(path, text, revision, fetched_at):
         facts.append((name, {
             "mbps": mbps, "text": raw, "unit": unit,
             "source": "https://learn.microsoft.com/azure/" + path.removeprefix("articles/").removesuffix(".md"),
-            "document": f"https://github.com/{REPOSITORY}/blob/{revision}/{path}#L{line_number}",
+            "document": f"https://github.com/{REPOSITORY}/blob/{revision}/{path}?plain=1#L{line_number}",
             "commit": revision, "fetchedAt": fetched_at,
         }))
     if section_found and not unavailable_table and (not header_found or not facts):

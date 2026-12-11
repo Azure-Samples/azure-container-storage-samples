@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 2,
+  "region": "uksouth",
+  "series": "Standard_HB",
+  "updatedAt": "2026-12-08T22:17:13Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_HB120-16rs_v3",
+      "region": "uksouth",
+      "series": "Standard_HB",
+      "family": "standardHBv3Family",
+      "vcpus": 120,
+      "availableVcpus": 16,
+      "memoryGiB": 456,
+      "localNvmeGiB": 1788.139,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hbv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hbv3-series.md#L100",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HB120-32rs_v3",
+      "region": "uksouth",
+      "series": "Standard_HB",
+      "family": "standardHBv3Family",
+      "vcpus": 120,
+      "availableVcpus": 32,
+      "memoryGiB": 456,
+      "localNvmeGiB": 1788.139,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hbv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hbv3-series.md#L99",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HB120-64rs_v3",
+      "region": "uksouth",
+      "series": "Standard_HB",
+      "family": "standardHBv3Family",
+      "vcpus": 120,
+      "availableVcpus": 64,
+      "memoryGiB": 456,
+      "localNvmeGiB": 1788.139,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hbv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hbv3-series.md#L98",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HB120-96rs_v3",
+      "region": "uksouth",
+      "series": "Standard_HB",
+      "family": "standardHBv3Family",
+      "vcpus": 120,
+      "availableVcpus": 96,
+      "memoryGiB": 456,
+      "localNvmeGiB": 1788.139,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hbv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hbv3-series.md#L97",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    },
+    {
+      "name": "Standard_HB120rs_v3",
+      "region": "uksouth",
+      "series": "Standard_HB",
+      "family": "standardHBv3Family",
+      "vcpus": 120,
+      "availableVcpus": 120,
+      "memoryGiB": 456,
+      "localNvmeGiB": 1788.139,
+      "localNvmeDisks": 2,
+      "tempStorageGiB": 480.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/high-performance-compute/hbv3-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/high-performance-compute/hbv3-series.md#L96",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 32,
+      "premiumStorage": true,
+      "gpus": null
+    }
+  ]
+}

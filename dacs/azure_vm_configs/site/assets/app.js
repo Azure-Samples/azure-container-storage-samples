@@ -120,9 +120,14 @@
       }
       if (legacy) {
         if (!Number.isFinite(Date.parse(source.reviewedAt))) throw new Error("Invalid legacy network review date.");
-      } else if (!/^[0-9a-f]{40}$/.test(source.commit) || !Number.isFinite(Date.parse(source.fetchedAt)) ||
-          !source.document?.startsWith(`https://github.com/MicrosoftDocs/azure-compute-docs/blob/${source.commit}/articles/virtual-machines/sizes/`)) {
-        throw new Error("Invalid network source revision or retrieval date.");
+      } else {
+        if (!/^[0-9a-f]{40}$/.test(source.commit) || !Number.isFinite(Date.parse(source.fetchedAt)) ||
+            !source.document?.startsWith(`https://github.com/MicrosoftDocs/azure-compute-docs/blob/${source.commit}/articles/virtual-machines/sizes/`)) {
+          throw new Error("Invalid network source revision or retrieval date.");
+        }
+        const documentUrl = new URL(source.document);
+        documentUrl.searchParams.set("plain", "1");
+        source.document = documentUrl.href;
       }
     }
     const signatures = new Set(sources.map(source => source.mbps === null

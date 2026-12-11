@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "region": "centralus",
+  "series": "Standard_NCC",
+  "updatedAt": "2026-12-08T22:06:24Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_NCC40ads_H100_v5",
+      "region": "centralus",
+      "series": "Standard_NCC",
+      "family": "StandardNCCads2023Family",
+      "vcpus": 40,
+      "availableVcpus": 40,
+      "memoryGiB": 320,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 1024.0,
+      "networkMbps": 40000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 40000.0,
+          "text": "40,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/nccadsh100v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/nccadsh100v5-series.md#L83",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": false,
+      "rdma": false,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": 1
+    }
+  ]
+}

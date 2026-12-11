@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 2,
+  "region": "southcentralus",
+  "series": "Standard_ND",
+  "updatedAt": "2026-12-08T22:16:16Z",
+  "source": "https://learn.microsoft.com/rest/api/compute/resource-skus/list",
+  "sizes": [
+    {
+      "name": "Standard_ND40rs_v2",
+      "region": "southcentralus",
+      "series": "Standard_ND",
+      "family": "standardNDSv2Family",
+      "vcpus": 40,
+      "availableVcpus": 40,
+      "memoryGiB": 672,
+      "localNvmeGiB": null,
+      "localNvmeDisks": null,
+      "tempStorageGiB": 2900.0,
+      "networkMbps": 24000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 24000.0,
+          "text": "24,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ndv2-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ndv2-series.md#L83",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 8,
+      "premiumStorage": true,
+      "gpus": 8
+    },
+    {
+      "name": "Standard_ND96amsr_A100_v4",
+      "region": "southcentralus",
+      "series": "Standard_ND",
+      "family": "standard NDAMSv4_A100Family",
+      "vcpus": 96,
+      "availableVcpus": 96,
+      "memoryGiB": 1800,
+      "localNvmeGiB": 7152.557,
+      "localNvmeDisks": 8,
+      "tempStorageGiB": 2900.0,
+      "networkMbps": 24000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 24000.0,
+          "text": "24,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ndma100v4-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ndma100v4-series.md#L83",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 8
+    },
+    {
+      "name": "Standard_ND96asr_v4",
+      "region": "southcentralus",
+      "series": "Standard_ND",
+      "family": "Standard NDASv4_A100 Family",
+      "vcpus": 96,
+      "availableVcpus": 96,
+      "memoryGiB": 900,
+      "localNvmeGiB": 7152.557,
+      "localNvmeDisks": 8,
+      "tempStorageGiB": 2900.0,
+      "networkMbps": 24000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 24000.0,
+          "text": "24,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ndasra100v4-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ndasra100v4-series.md#L83",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 8
+    },
+    {
+      "name": "Standard_ND96isr_H100_v5",
+      "region": "southcentralus",
+      "series": "Standard_ND",
+      "family": "standardNDSH100v5Family",
+      "vcpus": 96,
+      "availableVcpus": 96,
+      "memoryGiB": 1900,
+      "localNvmeGiB": 28610.229,
+      "localNvmeDisks": 8,
+      "tempStorageGiB": 1024.0,
+      "networkMbps": 80000.0,
+      "networkStatus": "exact",
+      "networkSources": [
+        {
+          "mbps": 80000.0,
+          "text": "80,000",
+          "unit": "Mbps",
+          "source": "https://learn.microsoft.com/azure/virtual-machines/sizes/gpu-accelerated/ndh100v5-series",
+          "document": "https://github.com/MicrosoftDocs/azure-compute-docs/blob/0d44bddf93ee7e471e576c82a3086483093c9a1f/articles/virtual-machines/sizes/gpu-accelerated/ndh100v5-series.md#L83",
+          "commit": "0d44bddf93ee7e471e576c82a3086483093c9a1f",
+          "fetchedAt": "2026-12-08T22:00:50Z"
+        }
+      ],
+      "maxNics": 8,
+      "acceleratedNetworking": true,
+      "rdma": true,
+      "architecture": "x64",
+      "maxDataDisks": 16,
+      "premiumStorage": true,
+      "gpus": 8
+    }
+  ]
+}
